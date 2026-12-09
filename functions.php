@@ -135,6 +135,24 @@ function raja_enqueue_modular_styles() {
     }
 }
 
+add_action( 'wp_enqueue_scripts', 'raja_enqueue_home_gift_popup', 35 );
+function raja_enqueue_home_gift_popup() {
+    if ( ! is_front_page() ) {
+        return;
+    }
+
+    $script_path = get_stylesheet_directory() . '/raja-home-gift-popup.js';
+    if ( file_exists( $script_path ) ) {
+        wp_enqueue_script(
+            'raja-home-gift-popup',
+            get_stylesheet_directory_uri() . '/raja-home-gift-popup.js',
+            array(),
+            filemtime( $script_path ),
+            true
+        );
+    }
+}
+
 add_action( 'wp_enqueue_scripts', function () {
     wp_enqueue_style(
         'raja-clover-font',

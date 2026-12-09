@@ -61,3 +61,326 @@ body.home .raja-snow-layer::after {
     radial-gradient(circle, rgba(255, 255, 255, 0.68) 1.5px, transparent 3px),
     radial-gradient(circle, rgba(240, 203, 93, 0.38) 1.8px, transparent 3.5px);
 }
+
+body.home .raja-gift-dialog {
+  width: min(620px, calc(100vw - 32px));
+  max-width: 620px;
+  max-height: min(88vh, 720px);
+  max-height: min(88dvh, 720px);
+  margin: auto;
+  padding: 0;
+  overflow: auto;
+  color: #f4ead1;
+  background: #10110f;
+  border: 1px solid rgba(240, 203, 93, 0.82);
+  border-radius: 12px;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(33, 70, 56, 0.52);
+}
+
+body.home .raja-gift-dialog::backdrop {
+  background: rgba(5, 7, 6, 0.78);
+  backdrop-filter: blur(4px);
+}
+
+body.home .raja-xmas-heading {
+  scroll-margin-top: clamp(76px, 12vh, 132px);
+}
+
+body.home .raja-xmas-heading:focus {
+  outline: 2px solid #fff3c4;
+  outline-offset: 4px;
+}
+
+body.home .raja-gift-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  min-height: 340px;
+  background:
+    radial-gradient(ellipse at 100% 0, rgba(91, 40, 51, 0.18), transparent 44%),
+    linear-gradient(145deg, #171613, #0d0e0c 72%);
+}
+
+body.home .raja-gift-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  color: #f4ead1;
+  font-size: 25px;
+  line-height: 1;
+  background: rgba(18, 43, 36, 0.94);
+  border: 1px solid rgba(240, 203, 93, 0.65);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: color 180ms ease, background-color 180ms ease, border-color 180ms ease;
+}
+
+body.home .raja-gift-close:focus-visible,
+body.home .raja-gift-cta:focus-visible {
+  outline: 2px solid #fff3c4;
+  outline-offset: 3px;
+}
+
+body.home .raja-gift-art {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 340px;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 50% 46%, rgba(240, 203, 93, 0.18), transparent 36%),
+    linear-gradient(155deg, #214638 0%, #122b24 58%, #10110f 100%);
+  border-right: 1px solid rgba(240, 203, 93, 0.32);
+}
+
+body.home .raja-gift-art::before,
+body.home .raja-gift-art::after {
+  content: "";
+  position: absolute;
+  width: 210px;
+  height: 1px;
+  background: repeating-linear-gradient(90deg, rgba(240, 203, 93, 0.54) 0 3px, transparent 3px 9px);
+  pointer-events: none;
+}
+
+body.home .raja-gift-art::before {
+  top: 22px;
+  left: -44px;
+  transform: rotate(45deg);
+}
+
+body.home .raja-gift-art::after {
+  right: -44px;
+  bottom: 24px;
+  transform: rotate(45deg);
+}
+
+body.home .raja-gift-season-mark,
+body.home .raja-gift-art-caption {
+  position: absolute;
+  z-index: 1;
+  color: rgba(244, 234, 209, 0.84);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+body.home .raja-gift-season-mark {
+  top: 22px;
+  left: 18px;
+}
+
+body.home .raja-gift-art-caption {
+  right: 12px;
+  bottom: 18px;
+  left: 12px;
+  text-align: center;
+}
+
+body.home .raja-gift-box {
+  position: relative;
+  display: block;
+  width: clamp(124px, 22vw, 154px);
+  height: clamp(100px, 18vw, 122px);
+  margin-top: 20px;
+  background: linear-gradient(145deg, #713740, #4a202a 72%);
+  border: 1px solid rgba(255, 227, 138, 0.92);
+  box-shadow: inset 0 0 0 5px rgba(19, 17, 15, 0.2), 0 18px 34px rgba(0, 0, 0, 0.38);
+}
+
+body.home .raja-gift-box::before,
+body.home .raja-gift-box::after {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  background: linear-gradient(90deg, #d6ad47, #fff0b0 52%, #bb8b2a);
+  box-shadow: 0 0 12px rgba(240, 203, 93, 0.28);
+}
+
+body.home .raja-gift-box::before {
+  top: 0;
+  bottom: 0;
+  left: calc(50% - 9px);
+  width: 18px;
+}
+
+body.home .raja-gift-box::after {
+  top: 44%;
+  right: 0;
+  left: 0;
+  height: 16px;
+}
+
+body.home .raja-gift-bow {
+  position: absolute;
+  top: calc(50% - 92px);
+  left: 50%;
+  z-index: 1;
+  width: 18px;
+  height: 16px;
+  background: #f0cb5d;
+  border: 1px solid #fff0b0;
+  border-radius: 4px;
+  transform: translateX(-50%);
+}
+
+body.home .raja-gift-bow::before,
+body.home .raja-gift-bow::after {
+  content: "";
+  position: absolute;
+  top: -8px;
+  width: 30px;
+  height: 21px;
+  border: 5px solid #d6ad47;
+  border-radius: 80% 30% 75% 30%;
+  box-shadow: inset 0 0 0 1px rgba(255, 240, 176, 0.5);
+}
+
+body.home .raja-gift-bow::before {
+  right: 8px;
+  transform: rotate(25deg);
+}
+
+body.home .raja-gift-bow::after {
+  left: 8px;
+  transform: scaleX(-1) rotate(25deg);
+}
+
+body.home .raja-gift-seal {
+  position: absolute;
+  top: 52%;
+  left: 50%;
+  z-index: 2;
+  width: 22px;
+  height: 22px;
+  background: #132c25;
+  border: 1px solid #fff0b0;
+  border-radius: 50%;
+  box-shadow: 0 0 0 3px rgba(18, 43, 36, 0.35);
+  transform: translate(-50%, -50%);
+}
+
+body.home .raja-gift-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 52px clamp(22px, 4vw, 38px) 32px;
+}
+
+body.home .raja-gift-kicker {
+  margin: 0 0 12px;
+  color: #f0cb5d;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+body.home .raja-gift-copy h2 {
+  max-width: 15ch;
+  margin: 0 0 14px;
+  color: #fff8e7;
+  font-size: clamp(23px, 3.2vw, 34px);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+}
+
+body.home .raja-gift-copy p#raja-gift-description {
+  max-width: 38ch;
+  margin: 0 0 22px;
+  color: rgba(244, 234, 209, 0.88);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+body.home .raja-gift-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 11px 18px;
+  color: #fff8e7;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-align: center;
+  text-transform: uppercase;
+  background-color: #214638;
+  border: 1px solid rgba(240, 203, 93, 0.82);
+  border-radius: 4px;
+  cursor: pointer;
+  transition: color 180ms ease, background-color 180ms ease, border-color 180ms ease, transform 180ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  body.home .raja-gift-close:hover {
+    color: #ffffff;
+    background: #3e1a23;
+    border-color: #f0cb5d;
+  }
+
+  body.home .raja-gift-cta:hover {
+    color: #ffffff;
+    background-color: #5b2833;
+    border-color: #f0cb5d;
+    transform: translateY(-1px);
+  }
+}
+
+@media (max-width: 600px) {
+  body.home .raja-gift-dialog {
+    max-height: min(90vh, 760px);
+    max-height: min(90dvh, 760px);
+  }
+
+  body.home .raja-gift-card {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+  }
+
+  body.home .raja-gift-art {
+    min-height: 178px;
+    border-right: 0;
+    border-bottom: 1px solid rgba(240, 203, 93, 0.32);
+  }
+
+  body.home .raja-gift-box {
+    width: 112px;
+    height: 78px;
+    margin-top: 16px;
+  }
+
+  body.home .raja-gift-bow {
+    top: calc(50% - 54px);
+  }
+
+  body.home .raja-gift-copy {
+    padding: 24px 22px 26px;
+  }
+
+  body.home .raja-gift-copy h2 {
+    max-width: 18ch;
+    font-size: clamp(22px, 7vw, 30px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.home .raja-gift-dialog,
+  body.home .raja-gift-close,
+  body.home .raja-gift-cta {
+    animation: none !important;
+    transition: none !important;
+  }
+}
