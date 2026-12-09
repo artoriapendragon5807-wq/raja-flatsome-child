@@ -69,8 +69,10 @@
       '  <button class="raja-gift-close" type="button" aria-label="Close holiday gift popup" autofocus>&times;</button>',
       '  <div class="raja-gift-art" aria-hidden="true">',
       '    <span class="raja-gift-season-mark">RAJA HOLIDAY EDITION</span>',
+      '    <span class="raja-gift-glow"></span>',
+      '    <span class="raja-gift-sparkles"></span>',
       '    <span class="raja-gift-bow"></span>',
-      '    <span class="raja-gift-box"><span class="raja-gift-seal"></span></span>',
+      '    <span class="raja-gift-box"><span class="raja-gift-lid"></span><span class="raja-gift-seal"></span></span>',
       '    <span class="raja-gift-art-caption">A gift for every round</span>',
       '  </div>',
       '  <div class="raja-gift-copy">',
@@ -108,6 +110,10 @@
       event.preventDefault();
       markAsShown();
       dialog.close('dismissed');
+    });
+
+    dialog.addEventListener('close', function () {
+      dialog.classList.remove('is-revealing');
     });
 
     dealsButton.addEventListener('click', function () {
@@ -151,7 +157,13 @@
       }
 
       try {
+        dialog.classList.remove('is-revealing');
         dialog.showModal();
+        window.requestAnimationFrame(function () {
+          if (dialog.open) {
+            dialog.classList.add('is-revealing');
+          }
+        });
         markAsShown();
       } catch (error) {
         dialog.remove();
