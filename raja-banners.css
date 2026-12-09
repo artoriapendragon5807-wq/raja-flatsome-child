@@ -175,6 +175,13 @@
 @media (min-width: 850px) {
   .banner_girl1 {
     position: relative;
+    --raja-banner-column-left: 69.5%;
+    --raja-banner-column-width: clamp(188px, 19vw, 272px);
+    --raja-banner-logo-top: 13%;
+    --raja-banner-logo-height: clamp(94px, 9.4vw, 134px);
+    --raja-banner-copy-top-gap: 10px;
+    --raja-banner-copy-height: clamp(28.4px, 2.698vw, 36.92px);
+    --raja-banner-craft-gap: 8px;
   }
 
   /* กล่องโลโก้ดำ-ทอง ระยะขอบบน-ล่างเท่ากันพอดี */
@@ -183,13 +190,13 @@
     white-space: pre-line;
     text-align: center;
     position: absolute !important;
-    left: 69.5% !important;
-    top: 13% !important;
+    left: var(--raja-banner-column-left) !important;
+    top: var(--raja-banner-logo-top) !important;
     bottom: auto !important;
     right: auto !important;
     z-index: 5;
-    width: clamp(188px, 19vw, 272px) !important;
-    height: clamp(94px, 9.4vw, 134px) !important;
+    width: var(--raja-banner-column-width) !important;
+    height: var(--raja-banner-logo-height) !important;
     padding: 0 10px 11px !important;
     box-sizing: border-box;
     pointer-events: none;
@@ -225,12 +232,12 @@
     white-space: pre-line;
     text-align: center;
     position: absolute !important;
-    left: 69.5% !important;
-    top: calc(13% + clamp(94px, 9.4vw, 134px) + 10px) !important;
+    left: var(--raja-banner-column-left) !important;
+    top: calc(var(--raja-banner-logo-top) + var(--raja-banner-logo-height) + var(--raja-banner-copy-top-gap)) !important;
     bottom: auto !important;
     right: auto !important;
     z-index: 6;
-    width: clamp(188px, 19vw, 272px) !important;
+    width: var(--raja-banner-column-width) !important;
     height: auto !important;
     padding: 0 6px !important;
     box-sizing: border-box;
@@ -340,11 +347,17 @@
 @media (min-width: 850px) {
   .banner.banner_girl1 .raja-info-widget {
     position: absolute !important;
-    left: 69.5% !important;
-    top: calc(13% + clamp(94px, 9.4vw, 134px) + 52px) !important;
+    left: var(--raja-banner-column-left) !important;
+    top: calc(
+      var(--raja-banner-logo-top) +
+      var(--raja-banner-logo-height) +
+      var(--raja-banner-copy-top-gap) +
+      var(--raja-banner-copy-height) +
+      var(--raja-banner-craft-gap)
+    ) !important;
     right: auto !important;
     bottom: auto !important;
-    width: clamp(188px, 19vw, 272px) !important;
+    width: var(--raja-banner-column-width) !important;
     margin: 0 !important;
     padding: 0 !important;
     display: flex !important;
