@@ -44,11 +44,11 @@
 
 .raja_set_title {
   margin: 0 0 12px;
-  font-size: 36px;
+  font-size: clamp(28px, 4vw, 48px);
   line-height: 1.2;
   font-weight: 700;
   color: #ffffff !important;
-  letter-spacing: 1px;
+  letter-spacing: -0.02em;
 }
 
 .raja_set_desc {
@@ -78,6 +78,11 @@
   color: #0d0d0d !important;
 }
 
+.raja_set_btn:focus-visible {
+  outline: 2px solid #fff3c4;
+  outline-offset: 4px;
+}
+
 .raja_set_items_bar {
   background: #111111;
   border-top: 1px solid rgba(197, 155, 39, 0.35);
@@ -98,14 +103,26 @@
 }
 
 .banner .raja-banner-kicker {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 12px !important;
   color: #ffffff !important;
   font-family: 'Montserrat', sans-serif !important;
-  font-size: 14px !important;
+  font-size: clamp(10px, 1.1vw, 13px) !important;
   font-weight: 800 !important;
-  letter-spacing: 3px !important;
+  letter-spacing: 0.24em !important;
   text-transform: uppercase !important;
   text-shadow: 0 3px 10px rgba(0, 0, 0, 0.95) !important;
   margin-bottom: 8px !important;
+}
+
+.banner .raja-banner-kicker::before,
+.banner .raja-banner-kicker::after {
+  content: "" !important;
+  width: clamp(18px, 3vw, 42px) !important;
+  height: 1px !important;
+  background: currentColor !important;
+  opacity: 0.72 !important;
 }
 
 .banner .raja-banner-title {
@@ -113,12 +130,14 @@
   -webkit-background-clip: text !important;
   -webkit-text-fill-color: transparent !important;
   font-family: 'Montserrat', sans-serif !important;
-  font-size: 46px !important;
+  font-size: clamp(42px, 8vw, 112px) !important;
   font-weight: 900 !important;
-  line-height: 1.08 !important;
+  line-height: 0.98 !important;
+  letter-spacing: -0.045em !important;
+  max-width: 12ch !important;
+  margin: 0 auto 18px !important;
   text-transform: uppercase !important;
-  filter: drop-shadow(0 5px 14px rgba(0, 0, 0, 0.92)) !important;
-  margin: 0 0 14px !important;
+  filter: drop-shadow(0 6px 20px rgba(0, 0, 0, 0.78)) !important;
 }
 
 .banner .raja-banner-sub {
@@ -126,10 +145,10 @@
   font-size: 16px !important;
   font-weight: 700 !important;
   line-height: 1.5 !important;
-  max-width: 740px !important;
+  max-width: min(740px, 88vw) !important;
   margin: 0 auto !important;
-  padding-top: 12px !important;
-  border-top: 1px solid rgba(240, 203, 93, 0.55) !important;
+  padding-top: 16px !important;
+  border-top: 1px solid rgba(240, 203, 93, 0.68) !important;
   text-shadow: 0 3px 10px rgba(0, 0, 0, 0.95) !important;
 }
 
@@ -145,8 +164,8 @@
 
 .banner.ippo_2:hover .banner-bg img,
 .banner.ippo_2:hover .bg.fill {
-  transform: scale(1.04) !important;
-  filter: contrast(1.1) !important;
+  transform: scale(1.025) !important;
+  filter: contrast(1.04) !important;
 }
 
 /* ป้ายโลโก้ RAJA BOXING (ระยะห่างบน-ล่างสมดุล) + คำอธิบายด้านล่าง บน .banner_girl1 */
@@ -175,7 +194,7 @@
     display: flex !important;
     align-items: flex-end !important;
     justify-content: center !important;
-    font-family: 'Montserrat', inherit;
+    font-family: 'Montserrat', sans-serif;
     font-weight: 900;
     font-size: clamp(22px, 2.15vw, 32px);
     line-height: 1.05;
@@ -215,7 +234,7 @@
     pointer-events: none;
     transform: none !important;
     display: block !important;
-    font-family: 'Montserrat', inherit;
+    font-family: 'Montserrat', sans-serif;
     font-weight: 700;
     font-size: clamp(10px, 0.95vw, 13px);
     line-height: 1.42;
@@ -228,20 +247,6 @@
 }
 
 
-
-/* ปุ่ม CRAFT วางตรงแนวเดียวกับกรอบโลโก้และคำอธิบายใต้โลโก้บน .banner_girl1 */
-@media (min-width: 850px) {
-  .banner_girl1 .raja-info-widget {
-    position: absolute !important;
-    left: 69.5% !important;
-    top: calc(13% + clamp(94px, 9.4vw, 134px) + 52px) !important;
-    width: clamp(188px, 19vw, 272px) !important;
-    margin: 0 !important;
-    display: flex !important;
-    justify-content: center !important;
-    z-index: 30;
-  }
-}
 
 .raja-info-widget {
   position: relative;
@@ -259,7 +264,7 @@
   color: #f0cb5d;
   border: 1px solid rgba(218, 176, 62, 0.65);
   border-radius: 3px;
-  font-family: 'Montserrat', inherit;
+  font-family: 'Montserrat', sans-serif;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.14em;
@@ -328,7 +333,7 @@
   .banner.banner_girl1 .raja-info-widget {
     position: absolute !important;
     left: 69.5% !important;
-    top: 43% !important; /* ปรับเลข 40% - 48% เพื่อขยับขึ้น/ลงใต้ BUILT FOR REAL RING WORK */
+    top: calc(13% + clamp(94px, 9.4vw, 134px) + 52px) !important;
     right: auto !important;
     bottom: auto !important;
     width: clamp(188px, 19vw, 272px) !important;
