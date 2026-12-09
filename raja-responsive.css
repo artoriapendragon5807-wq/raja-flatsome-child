@@ -59,6 +59,8 @@
   .raja-snow-layer::after,
   .banner.ippo_2 .banner-bg img,
   .banner.ippo_2 .bg.fill,
+  .raja-info-btn,
+  .raja-hover-panel,
   .ippo_set .product-small .col-inner,
   .ippo_set .box-image img,
   .speacial_home .product-small .col-inner,
@@ -73,6 +75,8 @@
 
   .banner.ippo_2:hover .banner-bg img,
   .banner.ippo_2:hover .bg.fill,
+  .raja-info-btn:hover,
+  .raja-info-btn:focus-visible,
   .ippo_set .product-small.col:hover .col-inner,
   .ippo_set .product-small.col:focus-within .col-inner,
   .ippo_set .product-small.col:hover .box-image img,

@@ -97,9 +97,11 @@
   color: #f0cb5d;
 }
 
-/* แชมป์เปี้ยนทองคำไล่เฉดบน Banner */
-.banner .text-box {
-  text-align: center !important;
+/* จัดแนวเฉพาะข้อความแบรนด์ Raja ไม่กระทบ banner อื่นใน Flatsome */
+.banner .raja-banner-kicker,
+.banner .raja-banner-title,
+.banner .raja-banner-sub {
+  text-align: center;
 }
 
 .banner .raja-banner-kicker {
@@ -126,6 +128,7 @@
 }
 
 .banner .raja-banner-title {
+  color: #f0cb5d !important;
   background: linear-gradient(180deg, #ffe38a 0%, #f0cb5d 48%, #c59b27 100%) !important;
   -webkit-background-clip: text !important;
   -webkit-text-fill-color: transparent !important;
@@ -280,6 +283,11 @@
   transform: translateY(-1px);
 }
 
+.raja-info-btn:focus-visible {
+  outline: 2px solid #fff3c4;
+  outline-offset: 4px;
+}
+
 /* ซ่อนแผงข้อความยาวตอนปกติ และไม่ให้ดัน layout */
 .raja-hover-panel {
   position: absolute;
@@ -355,5 +363,28 @@
     right: calc(100% + 12px) !important;
     left: auto !important;
     bottom: auto !important;
+  }
+}
+
+@media (max-width: 849px) and (hover: none) {
+  .banner.banner_girl1 .raja-info-widget {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .banner.banner_girl1 .raja-hover-panel {
+    position: static;
+    top: auto;
+    right: auto;
+    bottom: auto;
+    left: auto;
+    width: min(360px, calc(100vw - 32px));
+    max-width: calc(100vw - 32px);
+    margin-top: 10px;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: none;
   }
 }
