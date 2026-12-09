@@ -1,42 +1,15 @@
 (function () {
   'use strict';
 
-  const sessionKey = 'rajaHomeGiftPopupShownV1';
-  let shownInMemory = false;
-  let storageUnavailable = false;
+  let popupHandledThisPage = false;
   let modalWaitAttempts = 0;
 
-  function hasAlreadyShown() {
-    if (shownInMemory) {
-      return true;
-    }
-
-    if (storageUnavailable) {
-      return false;
-    }
-
-    try {
-      return window.sessionStorage.getItem(sessionKey) === '1';
-    } catch (error) {
-      storageUnavailable = true;
-      console.warn('Raja gift popup could not read sessionStorage; it will be limited to this page view.', error);
-      return false;
-    }
+  function hasBeenHandledThisPage() {
+    return popupHandledThisPage;
   }
 
-  function markAsShown() {
-    shownInMemory = true;
-
-    if (storageUnavailable) {
-      return;
-    }
-
-    try {
-      window.sessionStorage.setItem(sessionKey, '1');
-    } catch (error) {
-      storageUnavailable = true;
-      console.warn('Raja gift popup could not save its session state; it will be limited to this page view.', error);
-    }
+  function markHandledThisPage() {
+    popupHandledThisPage = true;
   }
 
   function initializeGiftPopup() {
@@ -50,7 +23,7 @@
       return;
     }
 
-    if (hasAlreadyShown()) {
+    if (hasBeenHandledThisPage()) {
       return;
     }
 
@@ -102,13 +75,13 @@
     }
 
     closeButton.addEventListener('click', function () {
-      markAsShown();
+      markHandledThisPage();
       dialog.close('dismissed');
     });
 
     dialog.addEventListener('cancel', function (event) {
       event.preventDefault();
-      markAsShown();
+      markHandledThisPage();
       dialog.close('dismissed');
     });
 
@@ -117,7 +90,7 @@
     });
 
     dealsButton.addEventListener('click', function () {
-      markAsShown();
+      markHandledThisPage();
       dialog.close('deals');
 
       window.requestAnimationFrame(function () {
@@ -140,7 +113,7 @@
     });
 
     function openWhenAvailable() {
-      if (hasAlreadyShown()) {
+      if (hasBeenHandledThisPage()) {
         dialog.remove();
         return;
       }
@@ -164,7 +137,7 @@
             dialog.classList.add('is-revealing');
           }
         });
-        markAsShown();
+        markHandledThisPage();
       } catch (error) {
         dialog.remove();
         console.warn('Raja gift popup could not be opened.', error);
