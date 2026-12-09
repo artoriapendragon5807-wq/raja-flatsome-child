@@ -1,0 +1,637 @@
+/* buttonset_1 */
+.button_set1.button,
+.button_set1 a.button {
+  background: linear-gradient(135deg, #a87b12 0%, #dfb132 55%, #c59b27 100%) !important;
+  color: #0a0a0a !important;
+  border: 1px solid #0a0a0a !important;
+  outline: 1px solid #f0cb5d !important;
+  font-weight: 900 !important;
+  letter-spacing: 1.6px !important;
+  text-transform: uppercase !important;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.35) !important;
+  border-radius: 3px !important;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.92) !important;
+}
+
+.button_set1.button:hover,
+.button_set1 a.button:hover {
+  background: #0d0d0d !important;
+  color: #f0cb5d !important;
+  border-color: #f0cb5d !important;
+  outline-color: #f0cb5d !important;
+}
+
+/* พื้นหลังโซน ippo_set โทนเข้ม-ทองสังเวียน */
+.ippo_set {
+  background: radial-gradient(circle at top center, #1f1b12 0%, #0d0d0d 75%) !important;
+  padding: 36px 22px 28px !important;
+  border-top: 2px solid #c59b27 !important;
+  border-bottom: 2px solid #c59b27 !important;
+  box-shadow: inset 0 0 60px rgba(0, 0, 0, 0.9) !important;
+}
+
+/* กรอบการ์ดสินค้า + เอฟเฟกต์ยกตัวและขอบทองตอนเอาเมาส์ชี้ */
+.ippo_set .product-small.col .col-inner {
+  background: #141414 !important;
+  border: 1px solid rgba(197, 155, 39, 0.35) !important;
+  border-radius: 6px !important;
+  overflow: hidden !important;
+  box-shadow: inset 0 0 0 1px rgba(240, 203, 93, 0.16) !important;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease, box-shadow 0.28s ease !important;
+}
+
+.ippo_set .product-small.col:hover .col-inner {
+  transform: translateY(-6px) !important;
+  border-color: #f0cb5d !important;
+  box-shadow: inset 0 0 0 1px rgba(240, 203, 93, 0.45), 0 14px 30px rgba(0, 0, 0, 0.9) !important;
+}
+
+/* ลายสปีดไลน์มังงะ + ซูมรูปสินค้าตอนโฮเวอร์ */
+.ippo_set .box-image {
+  background: repeating-linear-gradient(
+    -45deg,
+    #181818,
+    #181818 6px,
+    #202020 6px,
+    #202020 12px
+  ) !important;
+  border-bottom: 1px solid rgba(197, 155, 39, 0.3) !important;
+}
+
+.ippo_set .box-image img {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), filter 0.35s ease !important;
+}
+
+.ippo_set .product-small.col:hover .box-image img {
+  transform: scale(1.08) !important;
+  filter: contrast(1.08) saturate(1.1) !important;
+}
+
+/* ล็อกความสูงกล่องข้อความด้านล่างและชื่อรุ่นให้เท่ากัน */
+.ippo_set .box-text {
+  min-height: 152px !important;
+  padding: 16px 12px 18px !important;
+  background: linear-gradient(180deg, #161616 0%, #0d0d0d 100%) !important;
+  text-align: center !important;
+  overflow: visible !important;
+}
+
+.ippo_set .box-text .category {
+  color: #c59b27 !important;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 10.5px !important;
+  font-weight: 800 !important;
+  letter-spacing: 2.2px !important;
+  text-transform: uppercase !important;
+  opacity: 1 !important;
+  margin-bottom: 5px !important;
+}
+
+.ippo_set .box-text .name {
+  min-height: 56px !important;
+  margin-bottom: 6px !important;
+}
+
+.ippo_set .box-text .name a {
+  color: #ffffff !important;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 13.5px !important;
+  font-weight: 700 !important;
+  line-height: 1.4 !important;
+  transition: color 0.2s ease !important;
+}
+
+.ippo_set .product-small.col:hover .box-text .name a {
+  color: #f0cb5d !important;
+}
+
+/* ราคาและป้าย Sale! โทนทอง-ดำ */
+.ippo_set .price-wrapper,
+.ippo_set .price-wrapper .price,
+.ippo_set .price-wrapper .woocommerce-Price-amount {
+  display: inline !important;
+  color: #f0cb5d !important;
+  font-weight: 800 !important;
+}
+
+.ippo_set .box-text del,
+.ippo_set .box-text del .woocommerce-Price-amount {
+  color: #777777 !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  margin-right: 6px !important;
+}
+
+.ippo_set .badge-container .badge,
+.ippo_set .badge-container .badge-inner,
+.ippo_set .onsale {
+  background: linear-gradient(135deg, #c59b27 0%, #f0cb5d 100%) !important;
+  color: #0d0d0d !important;
+  font-family: 'Oswald', 'Montserrat', sans-serif !important;
+  font-weight: 700 !important;
+  font-size: 12px !important;
+  letter-spacing: 1.2px !important;
+  text-transform: uppercase !important;
+  border-radius: 2px !important;
+  border: 1px solid #0d0d0d !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.75) !important;
+  transform: skewX(-8deg) !important;
+  padding: 4px 10px !important;
+}
+
+/* =========================================================
+   SPECIAL DEALS: บังคับพื้นดำเชื่อมติดกันสนิท (.special_home_text + .speacial_home)
+   ========================================================= */
+
+.row:has(.special_home_text),
+.row:has(.speacial_home),
+.row:has(.special_home) {
+  max-width: 96vw !important;
+  width: 96vw !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+.row:has(.special_home_text),
+.row:has(.special_home_text) > .col,
+.row:has(.special_home_text) > .col > .col-inner {
+  margin-bottom: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+.row:has(.speacial_home),
+.row:has(.special_home),
+.row:has(.speacial_home) > .col,
+.row:has(.special_home) > .col,
+.row:has(.speacial_home) > .col > .col-inner,
+.row:has(.special_home) > .col > .col-inner {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
+
+/* ส่วนหัวข้อด้านบน (.special_home_text) */
+.special_home_text {
+  position: relative;
+  width: 100% !important;
+  max-width: 100% !important;
+  padding: 0 !important;
+  margin: 0 auto !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  z-index: 2;
+}
+
+.special_home_text p:empty,
+.special_home_text br {
+  display: none !important;
+}
+
+.special_home_text .raja-xmas-head {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 24px 28px 22px;
+  margin: 0 !important;
+  border-radius: 10px 10px 0 0 !important;
+  background: linear-gradient(180deg, #171411 0%, #110f0d 100%) !important;
+  border-top: 3px solid #d4a83a;
+  border-left: 1px solid rgba(212, 168, 58, 0.36);
+  border-right: 1px solid rgba(212, 168, 58, 0.36);
+  border-bottom: 0 !important;
+  overflow: hidden;
+}
+
+.special_home_text .raja-xmas-head::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2.5px;
+  background: linear-gradient(
+    90deg,
+    #991b1b 0%,
+    #e6be5a 28%,
+    #fff3c4 50%,
+    #e6be5a 72%,
+    #166534 100%
+  );
+}
+
+.special_home_text .raja-xmas-kicker {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.2px;
+  color: #e6be5a !important;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.special_home_text .raja-xmas-heading {
+  font-size: 28px !important;
+  font-weight: 800 !important;
+  color: #fff8e7 !important;
+  margin: 0 !important;
+  letter-spacing: 1.4px !important;
+  text-transform: uppercase !important;
+  line-height: 1.15 !important;
+}
+
+.special_home_text .raja-xmas-cta {
+  flex-shrink: 0;
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  color: #f6e3a6 !important;
+  background: rgba(143, 29, 36, 0.85);
+  border: 1px solid rgba(212, 168, 58, 0.65);
+  border-radius: 3px;
+  padding: 8px 16px;
+  text-transform: uppercase;
+  letter-spacing: 1.4px;
+  text-decoration: none !important;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.special_home_text .raja-xmas-cta:hover {
+  background: #d4a83a;
+  border-color: #f0cb5d;
+  color: #111111 !important;
+}
+
+/* กล่องสินค้าด้านล่าง (.speacial_home) ดึงขึ้นทับช่องว่างสีขาวให้พื้นดำเชื่อมติดกัน */
+.speacial_home,
+.special_home {
+  position: relative;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: -34px auto 0 !important;
+  padding: 22px 24px 28px !important;
+  border-radius: 0 0 10px 10px !important;
+  background: linear-gradient(180deg, #100e0c 0%, #0b0a09 100%) !important;
+  border-top: 0 !important;
+  border-bottom: 2px solid #c59b27 !important;
+  border-left: 1px solid rgba(212, 168, 58, 0.36) !important;
+  border-right: 1px solid rgba(212, 168, 58, 0.36) !important;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.28) !important;
+  overflow: visible;
+  z-index: 1;
+}
+
+.speacial_home::before,
+.special_home::before,
+.speacial_home::after,
+.special_home::after {
+  display: none !important;
+}
+
+/* การ์ดสินค้า: มีช่องว่างหายใจด้านบนกรอบรูป */
+.speacial_home .product-small.col .col-inner,
+.special_home .product-small.col .col-inner {
+  background: #141210 !important;
+  border: 1px solid rgba(197, 155, 39, 0.32) !important;
+  border-radius: 6px !important;
+  overflow: hidden !important;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease, box-shadow 0.28s ease !important;
+}
+
+.speacial_home .product-small.col:hover .col-inner,
+.special_home .product-small.col:hover .col-inner {
+  transform: translateY(-5px) !important;
+  border-color: #f0cb5d !important;
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.85) !important;
+}
+
+.speacial_home .box-image,
+.special_home .box-image {
+  padding: 14px 14px 10px !important;
+  background: repeating-linear-gradient(
+    -45deg,
+    #181613,
+    #181613 6px,
+    #201d19 6px,
+    #201d19 12px
+  ) !important;
+  border-bottom: 1px solid rgba(197, 155, 39, 0.24) !important;
+}
+
+.speacial_home .box-image .image-cover,
+.special_home .box-image .image-cover,
+.speacial_home .box-image .image-none,
+.special_home .box-image .image-none {
+  border-radius: 4px !important;
+  overflow: hidden !important;
+}
+
+.speacial_home .box-image img,
+.special_home .box-image img {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), filter 0.35s ease !important;
+}
+
+.speacial_home .product-small.col:hover .box-image img,
+.special_home .product-small.col:hover .box-image img {
+  transform: scale(1.06) !important;
+  filter: contrast(1.05) saturate(1.08) !important;
+}
+
+.speacial_home .box-text,
+.special_home .box-text {
+  min-height: 152px !important;
+  padding: 15px 12px 18px !important;
+  background: linear-gradient(180deg, #161411 0%, #0d0c0a 100%) !important;
+  text-align: center !important;
+}
+
+.speacial_home .box-text .category,
+.special_home .box-text .category {
+  color: #1f8a52 !important;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 10.5px !important;
+  font-weight: 800 !important;
+  letter-spacing: 2px !important;
+  text-transform: uppercase !important;
+  opacity: 1 !important;
+  margin-bottom: 5px !important;
+}
+
+.speacial_home .box-text .name,
+.special_home .box-text .name {
+  min-height: 54px !important;
+  margin-bottom: 6px !important;
+}
+
+.speacial_home .box-text .name a,
+.special_home .box-text .name a {
+  color: #fff8e7 !important;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 13.5px !important;
+  font-weight: 700 !important;
+  line-height: 1.4 !important;
+  transition: color 0.2s ease !important;
+}
+
+.speacial_home .product-small.col:hover .box-text .name a,
+.special_home .product-small.col:hover .box-text .name a {
+  color: #f0cb5d !important;
+}
+
+.speacial_home .price-wrapper,
+.speacial_home .price-wrapper .price,
+.speacial_home .price-wrapper .woocommerce-Price-amount,
+.special_home .price-wrapper,
+.special_home .price-wrapper .price,
+.special_home .price-wrapper .woocommerce-Price-amount {
+  display: inline !important;
+  color: #f0cb5d !important;
+  font-size: 15px !important;
+  font-weight: 800 !important;
+}
+
+.speacial_home .box-text del,
+.speacial_home .box-text del .woocommerce-Price-amount,
+.special_home .box-text del,
+.special_home .box-text del .woocommerce-Price-amount {
+  color: rgba(235, 224, 198, 0.45) !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  margin-right: 6px !important;
+}
+
+.speacial_home .badge-container .badge,
+.speacial_home .badge-container .badge-inner,
+.speacial_home .onsale,
+.special_home .badge-container .badge,
+.special_home .badge-container .badge-inner,
+.special_home .onsale {
+  background: linear-gradient(135deg, #991b1b 0%, #6b1014 100%) !important;
+  color: #fff6d6 !important;
+  font-family: 'Oswald', 'Montserrat', sans-serif !important;
+  font-weight: 700 !important;
+  font-size: 12px !important;
+  letter-spacing: 1.3px !important;
+  text-transform: uppercase !important;
+  border-radius: 2px !important;
+  border: 1px solid #f0cb5d !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.8) !important;
+  transform: skewX(-8deg) !important;
+  padding: 4px 10px !important;
+}
+
+.speacial_home .flickity-prev-next-button,
+.special_home .flickity-prev-next-button {
+  background: rgba(18, 15, 14, 0.92) !important;
+  border: 1px solid #c59b27 !important;
+  color: #f0cb5d !important;
+}
+
+.speacial_home .flickity-prev-next-button:hover,
+.special_home .flickity-prev-next-button:hover {
+  background: #991b1b !important;
+  border-color: #f0cb5d !important;
+  color: #fff8e7 !important;
+}
+
+@media (max-width: 640px) {
+  .special_home_text .raja-xmas-head {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 18px 18px 16px;
+  }
+
+  .special_home_text .raja-xmas-heading {
+    font-size: 22px !important;
+  }
+}
+
+
+/* =========================================================
+   RAJA HEADER: SEARCH, CATEGORIES & LOGO (LOGO AT BOTTOM)
+   ========================================================= */
+@media (min-width: 850px) {
+  /* พื้นหลัง header ไล่ระดับเข้มด้านบนอย่างเป็นธรรมชาติ ไม่กลบรูปด้านล่าง */
+  .header-main,
+  .header-wrapper.stuck .header-main {
+    position: relative !important;
+    z-index: 40 !important;
+    background: linear-gradient(
+      180deg,
+      rgba(10, 9, 8, 0.96) 0%,
+      rgba(14, 12, 9, 0.84) 72%,
+      rgba(14, 12, 9, 0) 100%
+    ) !important;
+  }
+
+  /* 1. แผงค้นหามินิมอลเด้งไปทางขวาตอน hover */
+  .header-main .header-nav-main > li.raja-nav-search-item {
+    position: relative !important;
+    display: inline-flex !important;
+    align-items: center !important;
+  }
+
+  .header-main .header-nav-main > li.raja-nav-search-item > a.raja-nav-search-link {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    color: #f0cb5d !important;
+    padding: 0 11px !important;
+    font-size: 20px !important;
+    filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.8)) !important;
+    transition: transform 0.2s ease, color 0.2s ease !important;
+  }
+
+  .header-main .header-nav-main > li.raja-nav-search-item > a.raja-nav-search-link i {
+    font-size: 20px !important;
+  }
+
+  .header-main .header-nav-main > li.raja-nav-search-item:hover > a.raja-nav-search-link,
+  .header-main .header-nav-main > li.raja-nav-search-item:focus-within > a.raja-nav-search-link {
+    color: #fff3c4 !important;
+    transform: scale(1.08) !important;
+  }
+
+  .header-main .raja-hover-search-panel {
+    position: absolute !important;
+    top: 50% !important;
+    left: calc(100% + 12px) !important;
+    transform: translateY(-50%) translateX(-8px) !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+    z-index: 999 !important;
+    width: 390px !important;
+    max-width: 45vw !important;
+    padding: 5px !important;
+    border-radius: 999px !important;
+    background: rgba(18, 16, 13, 0.96) !important;
+    border: 1px solid rgba(240, 203, 93, 0.45) !important;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55) !important;
+    backdrop-filter: blur(8px) !important;
+    transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease !important;
+  }
+
+  /* สะพาน hover ด้านซ้ายกันเมาส์หลุดตอนเลื่อนไปทางขวา */
+  .header-main .raja-hover-search-panel::before {
+    content: "" !important;
+    position: absolute !important;
+    top: 0 !important;
+    bottom: 0 !important;
+    left: -14px !important;
+    width: 14px !important;
+    height: auto !important;
+  }
+
+  .header-main .header-nav-main > li.raja-nav-search-item:hover .raja-hover-search-panel,
+  .header-main .header-nav-main > li.raja-nav-search-item:focus-within .raja-hover-search-panel {
+    opacity: 1 !important;
+    visibility: visible !important;
+    pointer-events: auto !important;
+    transform: translateY(-50%) translateX(0) !important;
+  }
+
+  .header-main .raja-hover-search-form {
+    display: flex !important;
+    align-items: center !important;
+    gap: 12px !important;
+    margin: 0 !important;
+    padding: 0 16px !important;
+    background: transparent !important;
+    border: 0 !important;
+    border-radius: 999px !important;
+    height: 46px !important;
+  }
+
+  .header-main .raja-hover-search-ico {
+    color: rgba(240, 203, 93, 0.88) !important;
+    font-size: 17px !important;
+    flex-shrink: 0 !important;
+  }
+
+  .header-main input.raja-hover-search-input,
+  .header-main input.raja-hover-search-input::placeholder {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    height: 40px !important;
+    line-height: 40px !important;
+    border: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    color: #fff8e7 !important;
+    font-size: 17px !important;
+    font-weight: 500 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .header-main input.raja-hover-search-input::placeholder {
+    color: rgba(240, 203, 93, 0.58) !important;
+  }
+
+  .header-main input.raja-hover-search-input:focus {
+    outline: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
+  }
+
+  .header-main button.raja-hover-search-submit {
+    display: none !important;
+  }
+
+  /* ซ่อนตัวค้นหาซ้ำใน nav-right */
+  .header-main .nav-right .header-search,
+  .header-main .nav-right li.header-search,
+  .header-main .nav-right .header-search-form,
+  .header-main .nav-right .search-form-container,
+  .header-main .nav-right .search-button,
+  .header-main .nav-right a[href="#search-lightbox"],
+  .header-main .nav-right [data-open="#search-lightbox"] {
+    display: none !important;
+  }
+
+  /* 2. หมวดหมู่ (GLOVES, SHORTS, ... SETS & BUNDLES) */
+  .header-main .header-nav-main > li > a {
+    font-size: 16.5px !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.9px !important;
+    padding-left: 11px !important;
+    padding-right: 11px !important;
+    line-height: 1.2 !important;
+    color: #fff8e7 !important;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85) !important;
+    transition: color 0.2s ease, text-shadow 0.2s ease !important;
+  }
+
+  .header-main .header-nav-main > li > a:hover,
+  .header-main .header-nav-main > li.current-menu-item > a,
+  .header-main .header-nav-main > li.current-menu-ancestor > a {
+    color: #f0cb5d !important;
+    text-shadow: 0 0 14px rgba(240, 203, 93, 0.35), 0 2px 8px rgba(0, 0, 0, 0.9) !important;
+  }
+
+  .header-main .header-nav-main > li > a i.icon-angle-down,
+  .header-main .header-nav-main > li > a .ux-menu-arrow {
+    font-size: 14px !important;
+    margin-left: 3px !important;
+    color: rgba(240, 203, 93, 0.82) !important;
+  }
+
+  /* 3. โลโก้ฝั่งซ้าย (อยู่ล่างสุด แก้ scale / max-height ได้ตรงนี้) */
+  .header-main .header-logo {
+    max-height: none !important;
+    overflow: visible !important;
+  }
+
+  .header-main .header-logo img,
+  .header-main .header-logo .header_logo img {
+    max-height: 104px !important;
+    width: auto !important;
+    transform: scale(1.68) !important;
+    transform-origin: left center !important;
+    filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.75)) !important;
+    transition: transform 0.2s ease !important;
+  }
+}
+

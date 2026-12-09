@@ -1,0 +1,446 @@
+/* ขยายแถบ Header ให้รับกับขนาดโลโก้ที่ใหญ่ขึ้น */
+.header-main .header-inner {
+  max-width: 100% !important;
+  padding-left: 36px !important;
+  padding-right: 36px !important;
+  min-height: 108px !important;
+}
+
+/* ขยายโลโก้ RAJA เพิ่มจากเดิมอีกนิด */
+.header .logo {
+  margin-left: 0 !important;
+  margin-right: 24px !important;
+  width: auto !important;
+}
+
+.header .logo img,
+.header .header-logo-dark,
+.header .header-logo-light {
+  max-height: 96px !important;
+  width: auto !important;
+}
+
+/* บังคับแถบเมนูหลักให้อยู่แถวเดียวแม้หน้าต่างแคบลง */
+.header-main .header-nav-main,
+.header-main .header-nav-main > li {
+  flex-wrap: nowrap !important;
+}
+
+.header-main .header-nav-main > li {
+  margin: 0 4px !important;
+  flex-shrink: 0 !important;
+}
+
+.header-main .header-nav-main > li > a {
+  font-size: 11.5px !important;
+  font-weight: 700 !important;
+  padding-left: 3px !important;
+  padding-right: 3px !important;
+  letter-spacing: 0 !important;
+  white-space: nowrap !important;
+}
+
+/* การ์ดวิดีโอ Poster Card */
+.raja-poster-wrap {
+  max-width: 780px;
+  margin: 26px auto 34px;
+  padding: 0 12px;
+}
+
+.raja-poster-card {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 14px;
+  background: #111111;
+  border: 1.5px solid rgba(197, 155, 39, 0.55);
+  box-shadow: 0 18px 38px rgba(17, 17, 17, 0.24);
+  cursor: pointer;
+  user-select: none;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.raja-poster-card:hover:not(.is-playing) {
+  border-color: #c59b27;
+  box-shadow: 0 22px 44px rgba(17, 17, 17, 0.34), 0 0 24px rgba(197, 155, 39, 0.22);
+}
+
+.raja-poster-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.45s ease, filter 0.3s ease;
+}
+
+.raja-poster-card:hover:not(.is-playing) .raja-poster-img {
+  transform: scale(1.03);
+  filter: brightness(0.86);
+}
+
+.raja-poster-vignette {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(17, 17, 17, 0.12) 0%, rgba(17, 17, 17, 0.25) 55%, rgba(17, 17, 17, 0.86) 100%);
+  pointer-events: none;
+}
+
+.raja-poster-center {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.raja-play-btn {
+  width: 72px;
+  height: 72px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(17, 17, 17, 0.78);
+  border: 2px solid rgba(197, 155, 39, 0.85);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45);
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), background 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.raja-play-triangle {
+  width: 0;
+  height: 0;
+  margin-left: 5px;
+  border-style: solid;
+  border-width: 13px 0 13px 23px;
+  border-color: transparent transparent transparent #f5f5f5;
+  transition: border-left-color 0.25s ease, transform 0.25s ease;
+}
+
+.raja-play-label {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  color: #ffffff;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.75);
+  transition: transform 0.25s ease, color 0.25s ease;
+}
+
+.raja-poster-card:hover:not(.is-playing) .raja-play-btn {
+  transform: scale(1.12);
+  background: #c59b27;
+  border-color: #f3d26b;
+  box-shadow: 0 14px 32px rgba(197, 155, 39, 0.42);
+}
+
+.raja-poster-card:hover:not(.is-playing) .raja-play-triangle {
+  border-left-color: #111111;
+}
+
+.raja-poster-card:hover:not(.is-playing) .raja-play-label {
+  color: #f3d26b;
+  transform: translateY(2px);
+}
+
+.raja-poster-caption {
+  position: absolute;
+  left: 18px;
+  bottom: 16px;
+  z-index: 2;
+  max-width: calc(100% - 36px);
+  padding: 8px 14px;
+  border-radius: 8px;
+  background: rgba(17, 17, 17, 0.82);
+  border-left: 3px solid #c59b27;
+  backdrop-filter: blur(4px);
+  pointer-events: none;
+}
+
+.raja-poster-kicker {
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+  color: #c59b27;
+  margin-bottom: 2px;
+}
+
+.raja-poster-heading {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #ffffff;
+}
+
+.raja-poster-card.is-playing {
+  border-color: #c59b27;
+  cursor: default;
+}
+
+.raja-poster-live {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.raja-poster-live iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* ขยายแถบ Header ให้รับกับขนาดโลโก้และเมนูที่ใหญ่ขึ้น */
+.header-main .header-inner {
+  max-width: 100% !important;
+  padding-left: 28px !important;
+  padding-right: 28px !important;
+  min-height: 112px !important;
+}
+
+/* โลโก้ RAJA ฝั่งซ้าย */
+.header .logo {
+  margin-left: 0 !important;
+  margin-right: 20px !important;
+  width: auto !important;
+}
+
+.header .logo img,
+.header .header-logo-dark,
+.header .header-logo-light {
+  max-height: 96px !important;
+  width: auto !important;
+}
+
+/* บังคับแถบเมนูหลักให้อยู่แถวเดียวแม้หน้าต่างแคบลง */
+.header-main .header-nav-main,
+.header-main .header-nav-main > li {
+  flex-wrap: nowrap !important;
+}
+
+.header-main .header-nav-main > li {
+  margin: 0 3px !important;
+  flex-shrink: 0 !important;
+}
+
+/* ขนาดตัวอักษรเมนูหลักด้านบน (ปรับลงมาที่ 13px ให้บาลานซ์พอดี) */
+.header-main .header-nav-main > li > a {
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  padding-left: 4.5px !important;
+  padding-right: 4.5px !important;
+  letter-spacing: 0.01em !important;
+  white-space: nowrap !important;
+}
+
+@media (min-width: 850px) {
+  .header-main,
+  .header-wrapper.stuck .header-main {
+    position: relative !important;
+    z-index: 40 !important;
+    background: #0d0b09 !important;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35) !important;
+  }
+
+  .header-main .header-nav-main > li > a {
+    color: #fff8e7 !important;
+    text-shadow: none !important;
+  }
+
+  .header-main .header-nav-main > li > a:hover,
+  .header-main .header-nav-main > li.current-menu-item > a,
+  .header-main .header-nav-main > li.current-menu-ancestor > a {
+    color: #f0cb5d !important;
+    text-shadow: none !important;
+  }
+
+  .header-main .header-nav-main > li.raja-nav-search-item > a.raja-nav-search-link {
+    color: #f0cb5d !important;
+    filter: none !important;
+  }
+}
+
+/* =========================================================
+   RAJA HEADER: SEARCH, CATEGORIES, SPACING & LOGO (AT BOTTOM)
+   ========================================================= */
+@media (min-width: 850px) {
+  body.page-transparent-header-light .header-main,
+  .header.transparent .header-wrapper.sticky-jump .header-main,
+  .header.transparent .header-wrapper.stuck .header-main,
+  .header.transparent .header-main,
+  .header-wrapper.sticky-jump .header-main,
+  .header-wrapper.stuck .header-main,
+  .header-main {
+    position: relative !important;
+    z-index: 40 !important;
+    background-color: #0d0b09 !important;
+    background-image: none !important;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45) !important;
+  }
+
+  /* 1. แผงค้นหามินิมอลเด้งไปทางขวาตอน hover */
+  .header-main .header-nav-main > li.raja-nav-search-item {
+    position: relative !important;
+    display: inline-flex !important;
+    align-items: center !important;
+  }
+
+  .header-main .header-nav-main > li.raja-nav-search-item > a.raja-nav-search-link {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    color: #f0cb5d !important;
+    padding: 0 9px !important;
+    font-size: 20px !important;
+    opacity: 1 !important;
+    filter: none !important;
+    transition: transform 0.2s ease, color 0.2s ease !important;
+  }
+
+  .header-main .header-nav-main > li.raja-nav-search-item > a.raja-nav-search-link i {
+    font-size: 20px !important;
+  }
+
+  .header-main .header-nav-main > li.raja-nav-search-item:hover > a.raja-nav-search-link,
+  .header-main .header-nav-main > li.raja-nav-search-item:focus-within > a.raja-nav-search-link {
+    color: #fff3c4 !important;
+    transform: scale(1.08) !important;
+  }
+
+  .header-main .raja-hover-search-panel {
+    position: absolute !important;
+    top: 50% !important;
+    left: calc(100% + 12px) !important;
+    transform: translateY(-50%) translateX(-8px) !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+    z-index: 999 !important;
+    width: 390px !important;
+    max-width: 45vw !important;
+    padding: 5px !important;
+    border-radius: 999px !important;
+    background: rgba(18, 16, 13, 0.96) !important;
+    border: 1px solid rgba(240, 203, 93, 0.45) !important;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55) !important;
+    backdrop-filter: blur(8px) !important;
+    transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease !important;
+  }
+
+  .header-main .raja-hover-search-panel::before {
+    content: "" !important;
+    position: absolute !important;
+    top: 0 !important;
+    bottom: 0 !important;
+    left: -14px !important;
+    width: 14px !important;
+    height: auto !important;
+  }
+
+  .header-main .header-nav-main > li.raja-nav-search-item:hover .raja-hover-search-panel,
+  .header-main .header-nav-main > li.raja-nav-search-item:focus-within .raja-hover-search-panel {
+    opacity: 1 !important;
+    visibility: visible !important;
+    pointer-events: auto !important;
+    transform: translateY(-50%) translateX(0) !important;
+  }
+
+  .header-main .raja-hover-search-form {
+    display: flex !important;
+    align-items: center !important;
+    gap: 12px !important;
+    margin: 0 !important;
+    padding: 0 16px !important;
+    background: transparent !important;
+    border: 0 !important;
+    border-radius: 999px !important;
+    height: 46px !important;
+  }
+
+  .header-main .raja-hover-search-ico {
+    color: rgba(240, 203, 93, 0.88) !important;
+    font-size: 17px !important;
+    flex-shrink: 0 !important;
+  }
+
+  .header-main input.raja-hover-search-input,
+  .header-main input.raja-hover-search-input::placeholder {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    height: 40px !important;
+    line-height: 40px !important;
+    border: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    color: #fff8e7 !important;
+    font-size: 17px !important;
+    font-weight: 500 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .header-main input.raja-hover-search-input::placeholder {
+    color: rgba(240, 203, 93, 0.58) !important;
+  }
+
+  .header-main input.raja-hover-search-input:focus {
+    outline: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
+  }
+
+  .header-main button.raja-hover-search-submit {
+    display: none !important;
+  }
+
+  .header-main .nav-right .header-search,
+  .header-main .nav-right li.header-search,
+  .header-main .nav-right .header-search-form,
+  .header-main .nav-right .search-form-container,
+  .header-main .nav-right .search-button,
+  .header-main .nav-right a[href="#search-lightbox"],
+  .header-main .nav-right [data-open="#search-lightbox"] {
+    display: none !important;
+  }
+
+  /* 2. หมวดหมู่ (GLOVES, SHORTS, ... SETS & BUNDLES) */
+  body.page-transparent-header-light .header-main .header-nav-main > li > a,
+  .header.transparent .header-wrapper.sticky-jump .header-main .header-nav-main > li > a,
+  .header.transparent .header-wrapper.stuck .header-main .header-nav-main > li > a,
+  .header.transparent .header-main .header-nav-main > li > a,
+  .header-wrapper.sticky-jump .header-main .header-nav-main > li > a,
+  .header-wrapper.stuck .header-main .header-nav-main > li > a,
+  .header-main .header-nav-main > li > a {
+    font-size: 14px !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.4px !important;
+    padding-left: 6.5px !important;
+    padding-right: 6.5px !important;
+    line-height: 1.2 !important;
+    color: #fff8e7 !important;
+    opacity: 1 !important;
+    text-shadow: none !important;
+    transition: color 0.2s ease !important;
+  }
+  /* 3. โลโก้ฝั่งซ้าย (อยู่ล่างสุด แก้ scale / max-height ได้ตรงนี้) */
+  .header-main .header-logo {
+    max-height: none !important;
+    overflow: visible !important;
+  }
+
+  .header-main .header-logo img,
+  .header-main .header-logo .header_logo img {
+    max-height: 104px !important;
+    width: auto !important;
+    transform: scale(1.68) !important;
+    transform-origin: left center !important;
+    filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.75)) !important;
+    transition: transform 0.2s ease !important;
+  }
+}

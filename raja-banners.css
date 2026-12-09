@@ -1,0 +1,354 @@
+/* Raja Boxing Editorial Set Showcase */
+.raja_set_hero {
+  position: relative;
+  min-height: 520px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+  background-color: #0d0d0d;
+  background-size: cover;
+  background-position: center;
+}
+
+.raja_set_hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(11, 11, 11, 0.88) 0%,
+    rgba(11, 11, 11, 0.35) 50%,
+    rgba(11, 11, 11, 0.12) 100%
+  );
+  z-index: 1;
+}
+
+.raja_set_hero_inner {
+  position: relative;
+  z-index: 2;
+  max-width: 780px;
+  padding: 44px 24px 48px;
+  color: #ffffff;
+}
+
+.raja_set_kicker {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #f0cb5d;
+  margin-bottom: 10px;
+}
+
+.raja_set_title {
+  margin: 0 0 12px;
+  font-size: 36px;
+  line-height: 1.2;
+  font-weight: 700;
+  color: #ffffff !important;
+  letter-spacing: 1px;
+}
+
+.raja_set_desc {
+  margin: 0 auto 22px;
+  max-width: 600px;
+  font-size: 15px;
+  line-height: 1.65;
+  color: #e6e6e6;
+}
+
+.raja_set_btn {
+  display: inline-block;
+  padding: 11px 28px;
+  background: #ffffff;
+  color: #111111 !important;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-decoration: none !important;
+  border: 1px solid #ffffff;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.raja_set_btn:hover {
+  background: #c59b27;
+  border-color: #f0cb5d;
+  color: #0d0d0d !important;
+}
+
+.raja_set_items_bar {
+  background: #111111;
+  border-top: 1px solid rgba(197, 155, 39, 0.35);
+  border-bottom: 1px solid rgba(197, 155, 39, 0.2);
+  padding: 18px 20px;
+  text-align: center;
+  color: #d8d8d8;
+  font-size: 13.5px;
+}
+
+.raja_set_items_bar strong {
+  color: #f0cb5d;
+}
+
+/* แชมป์เปี้ยนทองคำไล่เฉดบน Banner */
+.banner .text-box {
+  text-align: center !important;
+}
+
+.banner .raja-banner-kicker {
+  color: #ffffff !important;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 14px !important;
+  font-weight: 800 !important;
+  letter-spacing: 3px !important;
+  text-transform: uppercase !important;
+  text-shadow: 0 3px 10px rgba(0, 0, 0, 0.95) !important;
+  margin-bottom: 8px !important;
+}
+
+.banner .raja-banner-title {
+  background: linear-gradient(180deg, #ffe38a 0%, #f0cb5d 48%, #c59b27 100%) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 46px !important;
+  font-weight: 900 !important;
+  line-height: 1.08 !important;
+  text-transform: uppercase !important;
+  filter: drop-shadow(0 5px 14px rgba(0, 0, 0, 0.92)) !important;
+  margin: 0 0 14px !important;
+}
+
+.banner .raja-banner-sub {
+  color: #ffffff !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  line-height: 1.5 !important;
+  max-width: 740px !important;
+  margin: 0 auto !important;
+  padding-top: 12px !important;
+  border-top: 1px solid rgba(240, 203, 93, 0.55) !important;
+  text-shadow: 0 3px 10px rgba(0, 0, 0, 0.95) !important;
+}
+
+/* ซูมภาพมังงะช้าๆ + เพิ่มความคมหมึกดำตอน Hover */
+.banner.ippo_2 {
+  overflow: hidden !important;
+}
+
+.banner.ippo_2 .banner-bg img,
+.banner.ippo_2 .bg.fill {
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1), filter 0.4s ease !important;
+}
+
+.banner.ippo_2:hover .banner-bg img,
+.banner.ippo_2:hover .bg.fill {
+  transform: scale(1.04) !important;
+  filter: contrast(1.1) !important;
+}
+
+/* ป้ายโลโก้ RAJA BOXING (ระยะห่างบน-ล่างสมดุล) + คำอธิบายด้านล่าง บน .banner_girl1 */
+@media (min-width: 850px) {
+  .banner_girl1 {
+    position: relative;
+  }
+
+  /* กล่องโลโก้ดำ-ทอง ระยะขอบบน-ล่างเท่ากันพอดี */
+  .banner_girl1::before {
+    content: "RAJA\A BOXING";
+    white-space: pre-line;
+    text-align: center;
+    position: absolute !important;
+    left: 69.5% !important;
+    top: 13% !important;
+    bottom: auto !important;
+    right: auto !important;
+    z-index: 5;
+    width: clamp(188px, 19vw, 272px) !important;
+    height: clamp(94px, 9.4vw, 134px) !important;
+    padding: 0 10px 11px !important;
+    box-sizing: border-box;
+    pointer-events: none;
+    transform: none !important;
+    display: flex !important;
+    align-items: flex-end !important;
+    justify-content: center !important;
+    font-family: 'Montserrat', inherit;
+    font-weight: 900;
+    font-size: clamp(22px, 2.15vw, 32px);
+    line-height: 1.05;
+    letter-spacing: 0.12em;
+    background-color: rgba(14, 13, 11, 0.94);
+    background-image:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 42' fill='none'%3E%3Cpath d='M14 33L6 12L32 23L60 6L88 23L114 12L106 33H14Z' fill='%23ecc768'/%3E%3Cpath d='M14 33L6 12L32 23L60 6L88 23L114 12L106 33H14Z' stroke='%23fff4c8' stroke-width='1.5' stroke-linejoin='round'/%3E%3Crect x='14' y='35.5' width='92' height='2.8' rx='1' fill='%23d4a33b'/%3E%3Ccircle cx='6' cy='9.5' r='2.4' fill='%23f5d779'/%3E%3Ccircle cx='60' cy='3.5' r='2.9' fill='%23fff7d6'/%3E%3Ccircle cx='114' cy='9.5' r='2.4' fill='%23f5d779'/%3E%3C/svg%3E"),
+      radial-gradient(circle at 50% 48%, rgba(235, 196, 86, 0.11), transparent 72%),
+      linear-gradient(160deg, rgba(16, 15, 12, 0.94), rgba(8, 8, 7, 0.97));
+    background-repeat: no-repeat, no-repeat, no-repeat;
+    background-size: clamp(52px, 5.3vw, 74px) auto, 100% 100%, 100% 100%;
+    background-position: center 19%, center center, center center;
+    border: 1px solid rgba(218, 176, 62, 0.55);
+    box-shadow:
+      inset 0 0 0 1px rgba(255, 232, 160, 0.08),
+      0 8px 20px rgba(0, 0, 0, 0.8),
+      0 2px 6px rgba(0, 0, 0, 0.9);
+    color: #f0cb5d;
+    text-shadow: 0 2px 5px rgba(0, 0, 0, 0.92);
+  }
+
+  /* ข้อความคำอธิบายด้านล่าง ขยับตามความสูงกรอบใหม่ */
+  .banner_girl1::after {
+    content: "HANDCRAFTED IN THAILAND\A BUILT FOR REAL RING WORK";
+    white-space: pre-line;
+    text-align: center;
+    position: absolute !important;
+    left: 69.5% !important;
+    top: calc(13% + clamp(94px, 9.4vw, 134px) + 10px) !important;
+    bottom: auto !important;
+    right: auto !important;
+    z-index: 6;
+    width: clamp(188px, 19vw, 272px) !important;
+    height: auto !important;
+    padding: 0 6px !important;
+    box-sizing: border-box;
+    pointer-events: none;
+    transform: none !important;
+    display: block !important;
+    font-family: 'Montserrat', inherit;
+    font-weight: 700;
+    font-size: clamp(10px, 0.95vw, 13px);
+    line-height: 1.42;
+    letter-spacing: 0.14em;
+    color: rgba(242, 234, 210, 0.92);
+    text-shadow:
+      0 2px 8px rgba(0, 0, 0, 0.95),
+      0 1px 2px rgba(0, 0, 0, 1);
+  }
+}
+
+
+
+/* ปุ่ม CRAFT วางตรงแนวเดียวกับกรอบโลโก้และคำอธิบายใต้โลโก้บน .banner_girl1 */
+@media (min-width: 850px) {
+  .banner_girl1 .raja-info-widget {
+    position: absolute !important;
+    left: 69.5% !important;
+    top: calc(13% + clamp(94px, 9.4vw, 134px) + 52px) !important;
+    width: clamp(188px, 19vw, 272px) !important;
+    margin: 0 !important;
+    display: flex !important;
+    justify-content: center !important;
+    z-index: 30;
+  }
+}
+
+.raja-info-widget {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  z-index: 30;
+}
+
+.raja-info-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px;
+  background: rgba(14, 13, 11, 0.94);
+  color: #f0cb5d;
+  border: 1px solid rgba(218, 176, 62, 0.65);
+  border-radius: 3px;
+  font-family: 'Montserrat', inherit;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.75);
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.raja-info-btn:hover,
+.raja-info-btn:focus-visible {
+  border-color: #ffe38a;
+  transform: translateY(-1px);
+}
+
+/* ซ่อนแผงข้อความยาวตอนปกติ และไม่ให้ดัน layout */
+.raja-hover-panel {
+  position: absolute;
+  top: 0;
+  right: calc(100% + 12px);
+  width: min(360px, 78vw);
+  padding: 16px 18px;
+  background: rgba(12, 12, 12, 0.95);
+  border: 1px solid rgba(240, 203, 93, 0.5);
+  border-left: 3px solid #f0cb5d;
+  border-radius: 3px;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.75);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateX(8px);
+  transition: opacity 0.22s ease, transform 0.22s ease, visibility 0.22s ease;
+  z-index: 40;
+}
+
+.raja-panel-title {
+  color: #f0cb5d;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.raja-panel-desc {
+  margin: 0;
+  color: #e6e6e6;
+  font-size: 13px;
+  line-height: 1.6;
+  font-weight: 400;
+  white-space: normal;
+}
+
+/* แสดงแผงข้อความเฉพาะตอน hover หรือ focus ที่ widget */
+.raja-info-widget:hover .raja-hover-panel,
+.raja-info-widget:focus-within .raja-hover-panel {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateX(0);
+}
+
+
+
+@media (min-width: 850px) {
+  .banner.banner_girl1 .raja-info-widget {
+    position: absolute !important;
+    left: 69.5% !important;
+    top: 43% !important; /* ปรับเลข 40% - 48% เพื่อขยับขึ้น/ลงใต้ BUILT FOR REAL RING WORK */
+    right: auto !important;
+    bottom: auto !important;
+    width: clamp(188px, 19vw, 272px) !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    display: flex !important;
+    justify-content: center !important;
+    transform: none !important;
+    z-index: 30;
+  }
+
+  .banner.banner_girl1 .raja-info-btn {
+    position: relative;
+  }
+
+  .banner.banner_girl1 .raja-hover-panel {
+    position: absolute !important;
+    top: 0 !important;
+    right: calc(100% + 12px) !important;
+    left: auto !important;
+    bottom: auto !important;
+  }
+}

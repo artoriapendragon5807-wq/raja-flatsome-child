@@ -1,0 +1,48 @@
+/* หิมะตกสีขาวล้วน แบบคลีน ไม่รก */
+.raja-snow-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 999999;
+  overflow: hidden;
+  opacity: 0.78;
+  background-image:
+    radial-gradient(circle, rgba(255, 255, 255, 0.9) 2px, transparent 3.2px),
+    radial-gradient(circle, rgba(255, 255, 255, 0.75) 1.5px, transparent 2.8px),
+    radial-gradient(circle, rgba(255, 255, 255, 0.85) 2.5px, transparent 3.8px);
+  background-size: 280px 280px, 340px 340px, 380px 380px;
+  background-position: 25px 40px, 130px 110px, 210px 65px;
+  animation: rajaWhiteSnowFall 14s linear infinite;
+}
+
+.raja-snow-layer::after {
+  content: "";
+  position: absolute;
+  inset: -100% 0 0 0;
+  pointer-events: none;
+  opacity: 0.55;
+  background-image:
+    radial-gradient(circle, rgba(255, 255, 255, 0.8) 1.8px, transparent 3px),
+    radial-gradient(circle, rgba(255, 255, 255, 0.7) 2.2px, transparent 3.5px);
+  background-size: 360px 360px, 420px 420px;
+  background-position: 85px 50px, 240px 150px;
+  animation: rajaWhiteSnowDrift 22s linear infinite;
+}
+
+@keyframes rajaWhiteSnowFall {
+  0% {
+    background-position: 25px 40px, 130px 110px, 210px 65px;
+  }
+  100% {
+    background-position: 65px 420px, 165px 560px, 245px 480px;
+  }
+}
+
+@keyframes rajaWhiteSnowDrift {
+  0% {
+    transform: translateY(-18%) translateX(0);
+  }
+  100% {
+    transform: translateY(22%) translateX(-28px);
+  }
+}

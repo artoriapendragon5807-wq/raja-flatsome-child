@@ -1,0 +1,41 @@
+@media (max-width: 767px) {
+  .raja_set_hero {
+    min-height: 400px;
+  }
+
+  .raja_set_title {
+    font-size: 26px;
+  }
+}
+
+@media (max-width: 600px) {
+  .raja-poster-wrap {
+    margin: 20px auto 26px;
+  }
+  .raja-poster-card {
+    border-radius: 10px;
+  }
+  .raja-play-btn {
+    width: 58px;
+    height: 58px;
+  }
+  .raja-play-triangle {
+    border-width: 10px 0 10px 18px;
+    margin-left: 4px;
+  }
+  .raja-poster-caption {
+    left: 12px;
+    bottom: 12px;
+    padding: 6px 10px;
+  }
+  .raja-poster-heading {
+    font-size: 13px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .raja-snow-layer,
+  .raja-snow-layer::after {
+    animation: none !important;
+  }
+}
