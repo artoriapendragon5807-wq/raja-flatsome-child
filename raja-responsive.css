@@ -52,11 +52,21 @@
   .raja-poster-heading {
     font-size: 13px;
   }
+
+  body.home .special_home_text .raja-xmas-head {
+    justify-content: flex-start;
+    gap: 12px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .raja-snow-layer,
   .raja-snow-layer::after,
+  body.home .banner-grid .banner,
+  body.home .banner_girl1 .button,
+  body.home .banner.show-for-medium .button,
+  body.home .banner.ippo1 .button,
+  body.home .special_home_text .raja-xmas-cta,
   .banner.ippo_2 .banner-bg img,
   .banner.ippo_2 .bg.fill,
   .raja-info-btn,

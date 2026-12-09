@@ -437,3 +437,85 @@
     transform: none;
   }
 }
+
+/* Homepage holiday color wash; content and banner controls remain above it */
+body.home .banner_girl1 > .banner-inner > .banner-bg::after,
+body.home .banner.show-for-medium > .banner-inner > .banner-bg::after,
+body.home .banner.ippo1 > .banner-inner > .banner-bg::after,
+body.home .banner-grid .banner > .banner-inner > .banner-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    linear-gradient(118deg, rgba(18, 43, 36, 0.3) 0%, transparent 42%, rgba(62, 26, 35, 0.34) 100%);
+}
+
+body.home .banner_girl1 .banner-layers,
+body.home .banner.show-for-medium .banner-layers,
+body.home .banner.ippo1 .banner-layers,
+body.home .banner-grid .banner-layers {
+  z-index: 2;
+}
+
+body.home .banner-grid .banner {
+  box-sizing: border-box;
+  overflow: hidden;
+  border: 1px solid rgba(240, 203, 93, 0.48);
+  border-radius: 4px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
+  transition: border-color 220ms ease, box-shadow 220ms ease;
+}
+
+body.home .banner-grid .banner:focus-within {
+  outline: 2px solid #fff3c4;
+  outline-offset: 3px;
+}
+
+body.home .banner_girl1 .button,
+body.home .banner.show-for-medium .button,
+body.home .banner.ippo1 .button {
+  min-height: 44px;
+  color: var(--raja-holiday-cream) !important;
+  background: var(--raja-holiday-evergreen-deep) !important;
+  border-color: var(--raja-holiday-gold) !important;
+  box-shadow: inset 0 0 0 1px rgba(240, 203, 93, 0.16), 0 7px 20px rgba(0, 0, 0, 0.4) !important;
+  transition: color 180ms ease, background-color 180ms ease, border-color 180ms ease, box-shadow 180ms ease !important;
+}
+
+body.home .banner_girl1 .button:focus-visible,
+body.home .banner.show-for-medium .button:focus-visible,
+body.home .banner.ippo1 .button:focus-visible {
+  color: #ffffff !important;
+  background: var(--raja-holiday-wine-deep) !important;
+  outline: 2px solid #fff3c4 !important;
+  outline-offset: 4px !important;
+}
+
+body.home .banner_girl1 .raja-info-btn {
+  background-color: var(--raja-holiday-evergreen-deep);
+}
+
+body.home .banner_girl1 .raja-info-btn:focus-visible {
+  background-color: var(--raja-holiday-wine-deep);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  body.home .banner-grid .banner:hover {
+    border-color: var(--raja-holiday-gold);
+    box-shadow: 0 12px 28px rgba(18, 43, 36, 0.42), 0 0 0 1px rgba(91, 40, 51, 0.38);
+  }
+
+  body.home .banner_girl1 .button:hover,
+  body.home .banner.show-for-medium .button:hover,
+  body.home .banner.ippo1 .button:hover {
+    color: #ffffff !important;
+    background: var(--raja-holiday-wine-deep) !important;
+    border-color: var(--raja-holiday-gold) !important;
+  }
+
+  body.home .banner_girl1 .raja-info-btn:hover {
+    background-color: var(--raja-holiday-wine-deep);
+  }
+}

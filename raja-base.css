@@ -582,3 +582,24 @@
     transform: none;
   }
 }
+
+body.home {
+  --raja-holiday-evergreen: #214638;
+  --raja-holiday-evergreen-deep: #122b24;
+  --raja-holiday-wine: #5b2833;
+  --raja-holiday-wine-deep: #3e1a23;
+  --raja-holiday-cream: #f4ead1;
+  --raja-holiday-gold: #f0cb5d;
+}
+
+body.home .header-main {
+  border-bottom: 1px solid rgba(33, 70, 56, 0.72) !important;
+}
+
+body.home #masthead .header-nav-main > li.has-dropdown > ul.sub-menu.nav-dropdown.nav-dropdown-default {
+  border-top-color: var(--raja-holiday-wine) !important;
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.55),
+    0 12px 30px rgba(18, 43, 36, 0.28),
+    0 2px 8px rgba(0, 0, 0, 0.28) !important;
+}
