@@ -427,6 +427,10 @@
     text-shadow: none !important;
     transition: color 0.2s ease !important;
   }
+
+  .header-main .header-nav-main > li:not(.raja-nav-search-item) > a {
+    transform: translateY(-2px) !important;
+  }
   /* 3. โลโก้ฝั่งซ้าย (อยู่ล่างสุด แก้ scale / max-height ได้ตรงนี้) */
   .header-main .header-logo {
     max-height: none !important;

@@ -175,7 +175,7 @@
 .raja-welcome-bar {
   position: sticky;
   top: 0;
-  z-index: 45;
+  z-index: 1002;
   display: flex;
   min-height: 36px;
   align-items: center;
@@ -187,6 +187,12 @@
   border-bottom: 1px solid rgba(220, 180, 75, 0.66);
 }
 
+body:has(#header .header-wrapper.stuck) .raja-welcome-bar {
+  position: fixed;
+  z-index: 1002;
+  inset: 0 0 auto;
+}
+
 #header .header-wrapper.stuck {
   top: 36px !important;
 }
@@ -196,10 +202,10 @@
   padding: 0 12px;
   color: #e3bd57;
   font-family: "Cinzel", Georgia, serif;
-  font-size: clamp(9px, 0.75vw, 10px) !important;
+  font-size: clamp(12px, 1vw, 13px) !important;
   font-weight: 700;
   line-height: 1.2;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.1em;
   animation: raja-welcome-arrive 650ms ease-out both;
 }
 
