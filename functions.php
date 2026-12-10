@@ -99,6 +99,15 @@ function my_custom_admin_css() {
   </style>';
 }
 
+add_action( 'wp_body_open', 'raja_render_welcome_bar', 5 );
+function raja_render_welcome_bar() {
+    if ( is_admin() ) {
+        return;
+    }
+
+    echo '<div class="raja-welcome-bar"><p>Welcome to Raja Boxing</p></div>';
+}
+
 
 // Block unauthenticated add_to_wishlist requests
 add_action( 'init', function() {

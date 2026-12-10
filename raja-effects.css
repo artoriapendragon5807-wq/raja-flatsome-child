@@ -620,6 +620,62 @@ body.home #content .row:has(.raja_video) .col-inner > .raja_video > .raja_video 
   --raja-page-line: rgba(139, 108, 49, 0.3);
 }
 
+.raja-welcome-bar {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  min-height: 34px;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 6px 16px;
+  overflow: hidden;
+  color: var(--raja-page-evergreen);
+  background: linear-gradient(90deg, #f3ead7, #fffaf0 50%, #f3ead7);
+  border-bottom: 1px solid rgba(154, 118, 41, 0.38);
+}
+
+.raja-welcome-bar p {
+  margin: 0;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: clamp(10px, 0.9vw, 12px);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.12em;
+  text-align: center;
+  animation: rajaWelcomeTextReveal 650ms ease-out both;
+}
+
+.raja-welcome-bar::after {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: min(140px, 28vw);
+  height: 2px;
+  content: "";
+  background: linear-gradient(90deg, transparent, #c59b27, transparent);
+  transform: translateX(-50%) scaleX(0);
+  transform-origin: center;
+  animation: rajaWelcomeRuleReveal 900ms ease-out 120ms both;
+}
+
+@keyframes rajaWelcomeTextReveal {
+  from {
+    opacity: 0;
+    transform: translateY(3px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes rajaWelcomeRuleReveal {
+  to {
+    transform: translateX(-50%) scaleX(1);
+  }
+}
+
 html,
 body {
   background-color: var(--raja-page-ivory);
@@ -1223,5 +1279,19 @@ body.home .special_home .flickity-prev-next-button {
   .raja-snow-layer,
   .raja-snow-layer::after {
     animation: none !important;
+  }
+
+  .raja-welcome-bar p,
+  .raja-welcome-bar::after {
+    animation: none !important;
+  }
+
+  .raja-welcome-bar p {
+    opacity: 1;
+    transform: none;
+  }
+
+  .raja-welcome-bar::after {
+    transform: translateX(-50%) scaleX(1);
   }
 }
