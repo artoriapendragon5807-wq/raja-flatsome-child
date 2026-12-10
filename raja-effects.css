@@ -196,10 +196,10 @@
   padding: 0 12px;
   color: #e3bd57;
   font-family: "Cinzel", Georgia, serif;
-  font-size: clamp(10px, 0.85vw, 11px);
+  font-size: clamp(9px, 0.75vw, 10px) !important;
   font-weight: 700;
   line-height: 1.2;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.08em;
   animation: raja-welcome-arrive 650ms ease-out both;
 }
 
