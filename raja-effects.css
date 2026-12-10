@@ -721,6 +721,12 @@ body {
   box-shadow: 0 4px 18px rgba(32, 54, 42, 0.12) !important;
 }
 
+body.home #header.has-transparent .header-wrapper:not(.stuck) .header-main {
+  background: transparent !important;
+  border-bottom: 0 !important;
+  box-shadow: none !important;
+}
+
 #header .header-main .header-nav-main > li > a,
 #header .header-main .header-button a,
 #header .header-main .header-button .icon {
