@@ -21,29 +21,38 @@
   outline-color: #f0cb5d !important;
 }
 
+.button_set1.button:focus-visible,
+.button_set1 a.button:focus-visible {
+  outline: 2px solid #fff3c4 !important;
+  outline-offset: 4px !important;
+}
+
 /* พื้นหลังโซน ippo_set โทนเข้ม-ทองสังเวียน */
 .ippo_set {
-  background: radial-gradient(circle at top center, #1f1b12 0%, #0d0d0d 75%) !important;
-  padding: 36px 22px 28px !important;
-  border-top: 2px solid #c59b27 !important;
-  border-bottom: 2px solid #c59b27 !important;
-  box-shadow: inset 0 0 60px rgba(0, 0, 0, 0.9) !important;
+  background:
+    radial-gradient(ellipse at 50% 0, rgba(197, 155, 39, 0.13), transparent 58%),
+    linear-gradient(180deg, #11100e 0%, #090909 100%) !important;
+  padding: clamp(24px, 4vw, 42px) clamp(14px, 2.5vw, 30px) 30px !important;
+  border-top: 1px solid rgba(240, 203, 93, 0.58) !important;
+  border-bottom: 1px solid rgba(240, 203, 93, 0.34) !important;
+  box-shadow: inset 0 24px 52px rgba(0, 0, 0, 0.24) !important;
 }
 
 /* กรอบการ์ดสินค้า + เอฟเฟกต์ยกตัวและขอบทองตอนเอาเมาส์ชี้ */
 .ippo_set .product-small.col .col-inner {
   background: #141414 !important;
   border: 1px solid rgba(197, 155, 39, 0.35) !important;
-  border-radius: 6px !important;
+  border-radius: 4px !important;
   overflow: hidden !important;
-  box-shadow: inset 0 0 0 1px rgba(240, 203, 93, 0.16) !important;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.2), inset 0 0 0 1px rgba(240, 203, 93, 0.12) !important;
   transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease, box-shadow 0.28s ease !important;
 }
 
-.ippo_set .product-small.col:hover .col-inner {
-  transform: translateY(-6px) !important;
+.ippo_set .product-small.col:hover .col-inner,
+.ippo_set .product-small.col:focus-within .col-inner {
+  transform: translateY(-4px) !important;
   border-color: #f0cb5d !important;
-  box-shadow: inset 0 0 0 1px rgba(240, 203, 93, 0.45), 0 14px 30px rgba(0, 0, 0, 0.9) !important;
+  box-shadow: inset 0 0 0 1px rgba(240, 203, 93, 0.3), 0 14px 30px rgba(0, 0, 0, 0.5) !important;
 }
 
 /* ลายสปีดไลน์มังงะ + ซูมรูปสินค้าตอนโฮเวอร์ */
@@ -62,9 +71,10 @@
   transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), filter 0.35s ease !important;
 }
 
-.ippo_set .product-small.col:hover .box-image img {
-  transform: scale(1.08) !important;
-  filter: contrast(1.08) saturate(1.1) !important;
+.ippo_set .product-small.col:hover .box-image img,
+.ippo_set .product-small.col:focus-within .box-image img {
+  transform: scale(1.045) !important;
+  filter: contrast(1.04) saturate(1.04) !important;
 }
 
 /* ล็อกความสูงกล่องข้อความด้านล่างและชื่อรุ่นให้เท่ากัน */
@@ -101,8 +111,16 @@
   transition: color 0.2s ease !important;
 }
 
-.ippo_set .product-small.col:hover .box-text .name a {
+.ippo_set .product-small.col:hover .box-text .name a,
+.ippo_set .product-small.col:focus-within .box-text .name a {
   color: #f0cb5d !important;
+}
+
+.ippo_set .box-text .name a:focus-visible,
+.speacial_home .box-text .name a:focus-visible,
+.special_home .box-text .name a:focus-visible {
+  outline: 2px solid #fff3c4 !important;
+  outline-offset: 4px !important;
 }
 
 /* ราคาและป้าย Sale! โทนทอง-ดำ */
@@ -187,7 +205,7 @@
   display: none !important;
 }
 
-.special_home_text .raja-xmas-head {
+.special_home_text > div:first-child {
   position: relative;
   display: flex;
   justify-content: space-between;
@@ -204,7 +222,7 @@
   overflow: hidden;
 }
 
-.special_home_text .raja-xmas-head::before {
+.special_home_text > div:first-child::before {
   content: "";
   position: absolute;
   top: 0;
@@ -213,15 +231,15 @@
   height: 2.5px;
   background: linear-gradient(
     90deg,
-    #991b1b 0%,
-    #e6be5a 28%,
+    rgba(197, 155, 39, 0.28) 0%,
+    #c59b27 28%,
     #fff3c4 50%,
-    #e6be5a 72%,
-    #166534 100%
+    #c59b27 72%,
+    rgba(197, 155, 39, 0.28) 100%
   );
 }
 
-.special_home_text .raja-xmas-kicker {
+.special_home_text > div:first-child > div:first-child > span:first-child {
   display: block;
   font-size: 11px;
   font-weight: 700;
@@ -231,7 +249,7 @@
   margin-bottom: 6px;
 }
 
-.special_home_text .raja-xmas-heading {
+.special_home_text > div:first-child h2 {
   font-size: 28px !important;
   font-weight: 800 !important;
   color: #fff8e7 !important;
@@ -241,13 +259,13 @@
   line-height: 1.15 !important;
 }
 
-.special_home_text .raja-xmas-cta {
+.special_home_text > div:first-child a {
   flex-shrink: 0;
   display: inline-block;
   font-size: 12px;
   font-weight: 700;
   color: #f6e3a6 !important;
-  background: rgba(143, 29, 36, 0.85);
+  background: #171411;
   border: 1px solid rgba(212, 168, 58, 0.65);
   border-radius: 3px;
   padding: 8px 16px;
@@ -257,10 +275,15 @@
   transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 
-.special_home_text .raja-xmas-cta:hover {
+.special_home_text > div:first-child a:hover {
   background: #d4a83a;
   border-color: #f0cb5d;
   color: #111111 !important;
+}
+
+.special_home_text > div:first-child a:focus-visible {
+  outline: 2px solid #fff3c4;
+  outline-offset: 4px;
 }
 
 /* กล่องสินค้าด้านล่าง (.speacial_home) ดึงขึ้นทับช่องว่างสีขาวให้พื้นดำเชื่อมติดกัน */
@@ -300,10 +323,12 @@
 }
 
 .speacial_home .product-small.col:hover .col-inner,
-.special_home .product-small.col:hover .col-inner {
-  transform: translateY(-5px) !important;
+.speacial_home .product-small.col:focus-within .col-inner,
+.special_home .product-small.col:hover .col-inner,
+.special_home .product-small.col:focus-within .col-inner {
+  transform: translateY(-4px) !important;
   border-color: #f0cb5d !important;
-  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.85) !important;
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.5) !important;
 }
 
 .speacial_home .box-image,
@@ -333,9 +358,11 @@
 }
 
 .speacial_home .product-small.col:hover .box-image img,
-.special_home .product-small.col:hover .box-image img {
-  transform: scale(1.06) !important;
-  filter: contrast(1.05) saturate(1.08) !important;
+.speacial_home .product-small.col:focus-within .box-image img,
+.special_home .product-small.col:hover .box-image img,
+.special_home .product-small.col:focus-within .box-image img {
+  transform: scale(1.04) !important;
+  filter: contrast(1.04) saturate(1.04) !important;
 }
 
 .speacial_home .box-text,
@@ -348,7 +375,7 @@
 
 .speacial_home .box-text .category,
 .special_home .box-text .category {
-  color: #1f8a52 !important;
+  color: #c59b27 !important;
   font-family: 'Montserrat', sans-serif !important;
   font-size: 10.5px !important;
   font-weight: 800 !important;
@@ -375,6 +402,8 @@
 }
 
 .speacial_home .product-small.col:hover .box-text .name a,
+.speacial_home .product-small.col:focus-within .box-text .name a,
+.special_home .product-small.col:focus-within .box-text .name a,
 .special_home .product-small.col:hover .box-text .name a {
   color: #f0cb5d !important;
 }
@@ -436,17 +465,16 @@
 }
 
 @media (max-width: 640px) {
-  .special_home_text .raja-xmas-head {
+  .special_home_text > div:first-child {
     flex-direction: column;
     align-items: flex-start;
     padding: 18px 18px 16px;
   }
 
-  .special_home_text .raja-xmas-heading {
+  .special_home_text > div:first-child h2 {
     font-size: 22px !important;
   }
 }
-
 
 /* =========================================================
    RAJA HEADER: SEARCH, CATEGORIES & LOGO (LOGO AT BOTTOM)
@@ -634,4 +662,3 @@
     transition: transform 0.2s ease !important;
   }
 }
-

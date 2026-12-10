@@ -1,48 +1,378 @@
-/* หิมะตกสีขาวล้วน แบบคลีน ไม่รก */
-.raja-snow-layer {
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: 999999;
+.raja-promo-dialog {
+  width: min(860px, calc(100vw - 32px));
+  max-width: 860px;
+  max-height: min(90vh, 720px);
+  padding: 0;
+  overflow: auto;
+  color: #f8f2e3;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+.raja-promo-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.78);
+  backdrop-filter: blur(4px);
+}
+
+.raja-promo-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(220px, 0.85fr) minmax(0, 1.15fr);
+  min-height: 390px;
   overflow: hidden;
-  opacity: 0.78;
-  background-image:
-    radial-gradient(circle, rgba(255, 255, 255, 0.9) 2px, transparent 3.2px),
-    radial-gradient(circle, rgba(255, 255, 255, 0.75) 1.5px, transparent 2.8px),
-    radial-gradient(circle, rgba(255, 255, 255, 0.85) 2.5px, transparent 3.8px);
-  background-size: 280px 280px, 340px 340px, 380px 380px;
-  background-position: 25px 40px, 130px 110px, 210px 65px;
-  animation: rajaWhiteSnowFall 14s linear infinite;
+  color: #f8f2e3;
+  background: #10100f;
+  border: 1px solid rgba(220, 180, 75, 0.76);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.55), inset 0 0 0 5px rgba(220, 180, 75, 0.08);
 }
 
-.raja-snow-layer::after {
-  content: "";
+.raja-promo-dialog.is-revealing .raja-promo-card {
+  animation: raja-promo-enter 320ms ease-out both;
+}
+
+.raja-promo-art {
+  position: relative;
+  display: grid;
+  place-content: center;
+  min-height: 100%;
+  padding: 38px 24px;
+  overflow: hidden;
+  text-align: center;
+  background:
+    radial-gradient(ellipse at 50% 46%, rgba(196, 151, 44, 0.22), transparent 49%),
+    linear-gradient(145deg, #211c12, #0d0d0c 72%);
+  border-right: 1px solid rgba(220, 180, 75, 0.42);
+}
+
+.raja-promo-art::before,
+.raja-promo-art::after {
   position: absolute;
-  inset: -100% 0 0 0;
+  content: "";
   pointer-events: none;
-  opacity: 0.55;
-  background-image:
-    radial-gradient(circle, rgba(255, 255, 255, 0.8) 1.8px, transparent 3px),
-    radial-gradient(circle, rgba(255, 255, 255, 0.7) 2.2px, transparent 3.5px);
-  background-size: 360px 360px, 420px 420px;
-  background-position: 85px 50px, 240px 150px;
-  animation: rajaWhiteSnowDrift 22s linear infinite;
 }
 
-@keyframes rajaWhiteSnowFall {
-  0% {
-    background-position: 25px 40px, 130px 110px, 210px 65px;
+.raja-promo-art::before {
+  inset: 18px;
+  border: 1px solid rgba(220, 180, 75, 0.32);
+}
+
+.raja-promo-art::after {
+  inset: 26px;
+  border: 1px solid rgba(220, 180, 75, 0.12);
+}
+
+.raja-promo-mark {
+  position: relative;
+  z-index: 1;
+  color: #e3bd57;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: clamp(32px, 5vw, 52px);
+  font-weight: 700;
+  line-height: 0.98;
+  letter-spacing: 0.08em;
+  text-shadow: 0 3px 22px rgba(220, 180, 75, 0.2);
+}
+
+.raja-promo-art-caption {
+  position: relative;
+  z-index: 1;
+  margin-top: 20px;
+  color: #f4e4b7;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+}
+
+.raja-promo-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: clamp(32px, 5vw, 58px);
+}
+
+.raja-promo-kicker {
+  margin: 0 0 15px;
+  color: #e3bd57;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+.raja-promo-copy h2 {
+  margin: 0;
+  color: #fffaf0;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: clamp(26px, 4vw, 40px);
+  font-weight: 700;
+  line-height: 1.14;
+}
+
+.raja-promo-copy > p:not(.raja-promo-kicker) {
+  margin: 18px 0 28px;
+  color: #d7d0c1;
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.raja-promo-close {
+  position: absolute;
+  z-index: 2;
+  top: 12px;
+  right: 12px;
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  padding: 0;
+  color: #f8f2e3;
+  font-size: 28px;
+  line-height: 1;
+  background: rgba(0, 0, 0, 0.72);
+  border: 1px solid rgba(227, 189, 87, 0.78);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: color 160ms ease, background-color 160ms ease, border-color 160ms ease;
+}
+
+.raja-promo-close:hover {
+  color: #111;
+  background: #e3bd57;
+}
+
+.raja-promo-close:focus-visible,
+.raja-promo-cta:focus-visible {
+  outline: 3px solid #fff1bd;
+  outline-offset: 4px;
+}
+
+.raja-promo-cta {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 22px;
+  color: #111 !important;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-align: center;
+  text-decoration: none;
+  text-transform: uppercase;
+  background: linear-gradient(135deg, #e6c45f, #bd8f2e);
+  border: 1px solid #f0d783;
+  cursor: pointer;
+  transition: color 160ms ease, background-color 160ms ease, box-shadow 160ms ease;
+}
+
+.raja-promo-cta:hover {
+  color: #f8f2e3 !important;
+  background: #24211a;
+  box-shadow: 0 0 0 1px #e3bd57;
+}
+
+.raja-welcome-bar {
+  position: sticky;
+  top: 0;
+  z-index: 1002;
+  display: flex;
+  min-height: 36px;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  color: #e3bd57;
+  text-align: center;
+  background: linear-gradient(180deg, #171513, #090909);
+  border-bottom: 1px solid rgba(220, 180, 75, 0.66);
+}
+
+body:has(#header .header-wrapper.stuck) .raja-welcome-bar {
+  position: fixed;
+  z-index: 1002;
+  inset: 0 0 auto;
+}
+
+#header .header-wrapper.stuck {
+  top: 36px !important;
+}
+
+.raja-welcome-bar p {
+  margin: 0;
+  padding: 0 12px;
+  color: #e3bd57;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: clamp(12px, 1vw, 13px) !important;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.1em;
+  animation: raja-welcome-arrive 650ms ease-out both;
+}
+
+.raja-welcome-bar::after {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: min(140px, 28vw);
+  height: 2px;
+  content: "";
+  background: linear-gradient(90deg, transparent, #f0cb5d, transparent);
+  transform: translateX(-50%) scaleX(0.55);
+  transform-origin: center;
+  animation: raja-welcome-line 900ms ease-out 180ms both;
+}
+
+@keyframes raja-welcome-arrive {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
   }
-  100% {
-    background-position: 65px 420px, 165px 560px, 245px 480px;
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }
 
-@keyframes rajaWhiteSnowDrift {
-  0% {
-    transform: translateY(-18%) translateX(0);
+@keyframes raja-welcome-line {
+  to {
+    transform: translateX(-50%) scaleX(1);
   }
-  100% {
-    transform: translateY(22%) translateX(-28px);
+}
+
+@keyframes raja-promo-enter {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+#header .header-main,
+#header .header-wrapper.sticky-jump .header-main,
+#header .header-wrapper.stuck .header-main {
+  background: linear-gradient(180deg, #171513 0%, #090909 100%) !important;
+  border-bottom: 1px solid rgba(220, 180, 75, 0.48) !important;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.34) !important;
+}
+
+body.home #header.has-transparent .header-wrapper:not(.stuck) .header-main {
+  background: transparent !important;
+  border-bottom: 0 !important;
+  box-shadow: none !important;
+}
+
+#header .header-main .header-nav-main > li > a,
+#header .header-main .header-button a,
+#header .header-main .header-button .icon,
+#header .header-main .mobile-nav > li > a,
+#header .header-main .mobile-nav > li > a i {
+  color: #fff8e7 !important;
+  text-shadow: none !important;
+}
+
+#header .header-main .header-nav-main > li > a:hover,
+#header .header-main .header-nav-main > li > a:focus-visible,
+#header .header-main .header-nav-main > li.current-menu-item > a,
+#header .header-main .header-nav-main > li.current-menu-ancestor > a,
+#header .header-main .header-button a:hover,
+#header .header-main .header-button a:focus-visible,
+#header .header-main .mobile-nav > li > a:hover,
+#header .header-main .mobile-nav > li > a:focus-visible {
+  color: #f0cb5d !important;
+}
+
+#header .header-main .header-nav-main > li.raja-nav-search-item > a.raja-nav-search-link,
+#header .header-main .header-nav-main > li.raja-nav-search-item > a.raja-nav-search-link i {
+  color: #e3bd57 !important;
+}
+
+body.home #header.has-transparent .header-wrapper:not(.stuck) .header-main .header-nav-main > li > a,
+body.home #header.has-transparent .header-wrapper:not(.stuck) .header-main .header-button a,
+body.home #header.has-transparent .header-wrapper:not(.stuck) .header-main .header-button .icon {
+  color: #fffaf0 !important;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.72) !important;
+}
+
+body.home #header.has-transparent .header-wrapper:not(.stuck) .header-main .header-nav-main > li > a:hover,
+body.home #header.has-transparent .header-wrapper:not(.stuck) .header-main .header-nav-main > li > a:focus-visible,
+body.home #header.has-transparent .header-wrapper:not(.stuck) .header-main .header-nav-main > li.current-menu-item > a,
+body.home #header.has-transparent .header-wrapper:not(.stuck) .header-main .header-nav-main > li.current-menu-ancestor > a {
+  color: #f0cb5d !important;
+}
+
+.special_home_text h2 {
+  scroll-margin-top: 115px;
+}
+
+.special_home_text h2:focus {
+  outline: 2px solid #c59b27;
+  outline-offset: 6px;
+}
+
+@media (max-width: 640px) {
+  .raja-promo-dialog {
+    width: calc(100vw - 24px);
+    max-height: 92vh;
+  }
+
+  .raja-promo-card {
+    grid-template-columns: 1fr;
+  }
+
+  .raja-promo-art {
+    min-height: 150px;
+    padding: 24px 20px;
+    border-right: 0;
+    border-bottom: 1px solid rgba(220, 180, 75, 0.42);
+  }
+
+  .raja-promo-art::before {
+    inset: 12px 18px;
+  }
+
+  .raja-promo-art::after {
+    inset: 19px 25px;
+  }
+
+  .raja-promo-mark {
+    font-size: 30px;
+  }
+
+  .raja-promo-art-caption {
+    margin-top: 10px;
+    font-size: 9px;
+  }
+
+  .raja-promo-copy {
+    padding: 30px 24px 26px;
+  }
+
+  .raja-promo-copy h2 {
+    font-size: 27px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .raja-promo-dialog.is-revealing .raja-promo-card,
+  .raja-welcome-bar p,
+  .raja-welcome-bar::after {
+    animation: none !important;
+  }
+
+  .raja-welcome-bar p {
+    opacity: 1;
+    transform: none;
+  }
+
+  .raja-welcome-bar::after {
+    transform: translateX(-50%) scaleX(1);
+  }
+
+  .raja-promo-close,
+  .raja-promo-cta {
+    transition: none;
   }
 }

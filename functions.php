@@ -99,6 +99,15 @@ function my_custom_admin_css() {
   </style>';
 }
 
+add_action( 'flatsome_before_header', 'raja_render_welcome_bar', 5 );
+function raja_render_welcome_bar() {
+    if ( is_admin() ) {
+        return;
+    }
+
+    echo '<div class="raja-welcome-bar"><p>Welcome to Raja Boxing</p></div>';
+}
+
 
 // Block unauthenticated add_to_wishlist requests
 add_action( 'init', function() {
@@ -135,10 +144,28 @@ function raja_enqueue_modular_styles() {
     }
 }
 
+add_action( 'wp_enqueue_scripts', 'raja_enqueue_home_promo_popup', 35 );
+function raja_enqueue_home_promo_popup() {
+    if ( ! is_front_page() ) {
+        return;
+    }
+
+    $script_path = get_stylesheet_directory() . '/raja-home-promo-popup.js';
+    if ( file_exists( $script_path ) ) {
+        wp_enqueue_script(
+            'raja-home-promo-popup',
+            get_stylesheet_directory_uri() . '/raja-home-promo-popup.js',
+            array(),
+            filemtime( $script_path ),
+            true
+        );
+    }
+}
+
 add_action( 'wp_enqueue_scripts', function () {
     wp_enqueue_style(
         'raja-clover-font',
-        'https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&display=swap',
+        'https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Montserrat:wght@700;800;900&display=swap',
         array(),
         null
     );
