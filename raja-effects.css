@@ -701,6 +701,49 @@ body {
   filter: none !important;
 }
 
+body.home #header.has-transparent .header-wrapper.stuck .header-main .header-nav-main > li > a,
+body.home #header.has-transparent .header-wrapper.stuck .header-main .header-button a,
+body.home #header.has-transparent .header-wrapper.stuck .header-main .header-button .icon {
+  color: var(--raja-page-evergreen) !important;
+  text-shadow: none !important;
+}
+
+body.home #header.has-transparent .header-wrapper.stuck .header-main .mobile-nav > li > a,
+body.home #header.has-transparent .header-wrapper.stuck .header-main .mobile-nav > li > a i {
+  color: var(--raja-page-evergreen) !important;
+  text-shadow: none !important;
+}
+
+body.home #header.has-transparent .header-wrapper.stuck .header-main .header-nav-main > li > a i,
+body.home #header.has-transparent .header-wrapper.stuck .header-main .header-button .icon {
+  color: var(--raja-page-evergreen) !important;
+}
+
+body.home #header.has-transparent .header-wrapper.stuck .header-main .header-nav-main > li > a:hover,
+body.home #header.has-transparent .header-wrapper.stuck .header-main .header-nav-main > li > a:focus-visible,
+body.home #header.has-transparent .header-wrapper.stuck .header-main .header-nav-main > li.current-menu-item > a,
+body.home #header.has-transparent .header-wrapper.stuck .header-main .header-nav-main > li.current-menu-ancestor > a,
+body.home #header.has-transparent .header-wrapper.stuck .header-main .header-button a:hover,
+body.home #header.has-transparent .header-wrapper.stuck .header-main .header-button a:focus-visible {
+  color: var(--raja-page-gold) !important;
+}
+
+body.home #header.has-transparent .header-wrapper.stuck .header-main .mobile-nav > li > a:hover,
+body.home #header.has-transparent .header-wrapper.stuck .header-main .mobile-nav > li > a:focus-visible,
+body.home #header.has-transparent .header-wrapper.stuck .header-main .mobile-nav > li > a:hover i,
+body.home #header.has-transparent .header-wrapper.stuck .header-main .mobile-nav > li > a:focus-visible i {
+  color: var(--raja-page-gold) !important;
+}
+
+body.home #header.has-transparent .header-wrapper.stuck .header-main .header-nav-main > li > a:hover i,
+body.home #header.has-transparent .header-wrapper.stuck .header-main .header-nav-main > li > a:focus-visible i,
+body.home #header.has-transparent .header-wrapper.stuck .header-main .header-nav-main > li.current-menu-item > a i,
+body.home #header.has-transparent .header-wrapper.stuck .header-main .header-nav-main > li.current-menu-ancestor > a i,
+body.home #header.has-transparent .header-wrapper.stuck .header-main .header-button a:hover .icon,
+body.home #header.has-transparent .header-wrapper.stuck .header-main .header-button a:focus-visible .icon {
+  color: var(--raja-page-gold) !important;
+}
+
 #header .header-main .raja-hover-search-panel {
   color: var(--raja-page-ink) !important;
   background: rgba(255, 250, 240, 0.98) !important;
