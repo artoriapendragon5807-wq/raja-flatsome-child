@@ -144,17 +144,17 @@ function raja_enqueue_modular_styles() {
     }
 }
 
-add_action( 'wp_enqueue_scripts', 'raja_enqueue_home_gift_popup', 35 );
-function raja_enqueue_home_gift_popup() {
+add_action( 'wp_enqueue_scripts', 'raja_enqueue_home_promo_popup', 35 );
+function raja_enqueue_home_promo_popup() {
     if ( ! is_front_page() ) {
         return;
     }
 
-    $script_path = get_stylesheet_directory() . '/raja-home-gift-popup.js';
+    $script_path = get_stylesheet_directory() . '/raja-home-promo-popup.js';
     if ( file_exists( $script_path ) ) {
         wp_enqueue_script(
-            'raja-home-gift-popup',
-            get_stylesheet_directory_uri() . '/raja-home-gift-popup.js',
+            'raja-home-promo-popup',
+            get_stylesheet_directory_uri() . '/raja-home-promo-popup.js',
             array(),
             filemtime( $script_path ),
             true

@@ -12,15 +12,20 @@
     popupHandledThisPage = true;
   }
 
-  function initializeGiftPopup() {
+  function initializePromoPopup() {
     if (!document.body.classList.contains('home')) {
       return;
     }
 
-    const dealsHeading = document.querySelector('.special_home_text .raja-xmas-heading');
+    const dealsHeading = document.querySelector('.special_home_text h2');
     if (!dealsHeading) {
-      console.warn('Raja gift popup was not initialized because the Special Deals heading is missing.');
+      console.warn('Raja promotions popup was not initialized because the Special Deals heading is missing.');
       return;
+    }
+
+    const dealsKicker = document.querySelector('.special_home_text span');
+    if (dealsKicker) {
+      dealsKicker.textContent = 'RAJA BOXING EXCLUSIVE';
     }
 
     if (hasBeenHandledThisPage()) {
@@ -28,39 +33,35 @@
     }
 
     if (!window.HTMLDialogElement || typeof window.HTMLDialogElement.prototype.showModal !== 'function') {
-      console.warn('Raja gift popup requires native dialog support and was not shown.');
+      console.warn('Raja promotions popup requires native dialog support and was not shown.');
       return;
     }
 
     const dialog = document.createElement('dialog');
-    dialog.className = 'raja-gift-dialog';
+    dialog.className = 'raja-promo-dialog';
     dialog.setAttribute('aria-modal', 'true');
-    dialog.setAttribute('aria-labelledby', 'raja-gift-title');
-    dialog.setAttribute('aria-describedby', 'raja-gift-description');
+    dialog.setAttribute('aria-labelledby', 'raja-promo-title');
+    dialog.setAttribute('aria-describedby', 'raja-promo-description');
     dialog.innerHTML = [
-      '<div class="raja-gift-card">',
-      '  <button class="raja-gift-close" type="button" aria-label="Close holiday gift popup" autofocus>&times;</button>',
-      '  <div class="raja-gift-art" aria-hidden="true">',
-      '    <span class="raja-gift-season-mark">RAJA HOLIDAY EDITION</span>',
-      '    <span class="raja-gift-glow"></span>',
-      '    <span class="raja-gift-sparkles"></span>',
-      '    <span class="raja-gift-bow"></span>',
-      '    <span class="raja-gift-box"><span class="raja-gift-lid"></span><span class="raja-gift-seal"></span></span>',
-      '    <span class="raja-gift-art-caption">A gift for every round</span>',
+      '<div class="raja-promo-card">',
+      '  <button class="raja-promo-close" type="button" aria-label="Close promotions popup" autofocus>&times;</button>',
+      '  <div class="raja-promo-art" aria-hidden="true">',
+      '    <span class="raja-promo-mark">RAJA<br>BOXING</span>',
+      '    <span class="raja-promo-art-caption">BUILT FOR THE RING</span>',
       '  </div>',
-      '  <div class="raja-gift-copy">',
-      '    <p class="raja-gift-kicker">Season\'s greetings from Raja</p>',
-      '    <h2 id="raja-gift-title">A little something for your next round</h2>',
-      '    <p id="raja-gift-description">Celebrate the season with fight-night essentials, handcrafted gear, and special offers picked for the ring.</p>',
-      '    <button class="raja-gift-cta" type="button">Explore Special Deals</button>',
+      '  <div class="raja-promo-copy">',
+      '    <p class="raja-promo-kicker">RAJA BOXING · SPECIAL OFFERS</p>',
+      '    <h2 id="raja-promo-title">Gear up for your next round</h2>',
+      '    <p id="raja-promo-description">Explore handpicked boxing equipment and current offers, crafted for the ring.</p>',
+      '    <button class="raja-promo-cta" type="button">Explore Special Deals</button>',
       '  </div>',
       '</div>'
     ].join('');
 
     document.body.appendChild(dialog);
 
-    const closeButton = dialog.querySelector('.raja-gift-close');
-    const dealsButton = dialog.querySelector('.raja-gift-cta');
+    const closeButton = dialog.querySelector('.raja-promo-close');
+    const dealsButton = dialog.querySelector('.raja-promo-cta');
 
     function hasAnotherVisibleModal() {
       return Array.from(document.querySelectorAll('[aria-modal="true"], dialog[open]')).some(function (element) {
@@ -95,7 +96,7 @@
 
       window.requestAnimationFrame(function () {
         if (!dealsHeading.isConnected) {
-          console.warn('Raja gift popup closed, but the Special Deals heading is no longer available.');
+          console.warn('Raja promotions popup closed, but the Special Deals heading is no longer available.');
           return;
         }
 
@@ -124,7 +125,7 @@
           window.setTimeout(openWhenAvailable, 500);
         } else {
           dialog.remove();
-          console.warn('Raja gift popup was not shown because another modal remained open.');
+          console.warn('Raja promotions popup was not shown because another modal remained open.');
         }
         return;
       }
@@ -140,7 +141,7 @@
         markHandledThisPage();
       } catch (error) {
         dialog.remove();
-        console.warn('Raja gift popup could not be opened.', error);
+        console.warn('Raja promotions popup could not be opened.', error);
       }
     }
 
@@ -148,8 +149,8 @@
   }
 
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', initializeGiftPopup, { once: true });
+    document.addEventListener('DOMContentLoaded', initializePromoPopup, { once: true });
   } else {
-    initializeGiftPopup();
+    initializePromoPopup();
   }
 })();

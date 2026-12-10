@@ -205,7 +205,7 @@
   display: none !important;
 }
 
-.special_home_text .raja-xmas-head {
+.special_home_text > div:first-child {
   position: relative;
   display: flex;
   justify-content: space-between;
@@ -222,7 +222,7 @@
   overflow: hidden;
 }
 
-.special_home_text .raja-xmas-head::before {
+.special_home_text > div:first-child::before {
   content: "";
   position: absolute;
   top: 0;
@@ -239,7 +239,7 @@
   );
 }
 
-.special_home_text .raja-xmas-kicker {
+.special_home_text > div:first-child > div:first-child > span:first-child {
   display: block;
   font-size: 11px;
   font-weight: 700;
@@ -249,7 +249,7 @@
   margin-bottom: 6px;
 }
 
-.special_home_text .raja-xmas-heading {
+.special_home_text > div:first-child h2 {
   font-size: 28px !important;
   font-weight: 800 !important;
   color: #fff8e7 !important;
@@ -259,13 +259,13 @@
   line-height: 1.15 !important;
 }
 
-.special_home_text .raja-xmas-cta {
+.special_home_text > div:first-child a {
   flex-shrink: 0;
   display: inline-block;
   font-size: 12px;
   font-weight: 700;
   color: #f6e3a6 !important;
-  background: rgba(143, 29, 36, 0.85);
+  background: #171411;
   border: 1px solid rgba(212, 168, 58, 0.65);
   border-radius: 3px;
   padding: 8px 16px;
@@ -275,13 +275,13 @@
   transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 
-.special_home_text .raja-xmas-cta:hover {
+.special_home_text > div:first-child a:hover {
   background: #d4a83a;
   border-color: #f0cb5d;
   color: #111111 !important;
 }
 
-.special_home_text .raja-xmas-cta:focus-visible {
+.special_home_text > div:first-child a:focus-visible {
   outline: 2px solid #fff3c4;
   outline-offset: 4px;
 }
@@ -465,17 +465,16 @@
 }
 
 @media (max-width: 640px) {
-  .special_home_text .raja-xmas-head {
+  .special_home_text > div:first-child {
     flex-direction: column;
     align-items: flex-start;
     padding: 18px 18px 16px;
   }
 
-  .special_home_text .raja-xmas-heading {
+  .special_home_text > div:first-child h2 {
     font-size: 22px !important;
   }
 }
-
 
 /* =========================================================
    RAJA HEADER: SEARCH, CATEGORIES & LOGO (LOGO AT BOTTOM)
@@ -663,104 +662,3 @@
     transition: transform 0.2s ease !important;
   }
 }
-
-/* Homepage Christmas refresh: evergreen, wine and Raja gold */
-body.home .special_home_text .raja-xmas-head {
-  background:
-    linear-gradient(112deg, rgba(33, 70, 56, 0.48) 0%, rgba(17, 15, 13, 0.97) 48%, rgba(91, 40, 51, 0.42) 100%) !important;
-  border-left-color: rgba(33, 70, 56, 0.74);
-  border-right-color: rgba(91, 40, 51, 0.7);
-}
-
-body.home .special_home_text .raja-xmas-cta {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 44px;
-  color: var(--raja-holiday-cream) !important;
-  background: linear-gradient(135deg, var(--raja-holiday-evergreen), var(--raja-holiday-evergreen-deep));
-  border-color: rgba(240, 203, 93, 0.76);
-}
-
-body.home .special_home_text .raja-xmas-cta:focus-visible {
-  color: #ffffff !important;
-  background: var(--raja-holiday-wine-deep);
-  outline-color: #fff3c4;
-}
-
-body.home .speacial_home,
-body.home .special_home {
-  background:
-    linear-gradient(112deg, rgba(33, 70, 56, 0.16), transparent 42%, rgba(91, 40, 51, 0.18)),
-    linear-gradient(180deg, #100e0c 0%, #0b0a09 100%) !important;
-  border-bottom-color: var(--raja-holiday-evergreen) !important;
-}
-
-body.home .speacial_home .product-small.col .col-inner,
-body.home .special_home .product-small.col .col-inner {
-  border-color: rgba(240, 203, 93, 0.4) !important;
-}
-
-body.home .speacial_home .product-small.col:nth-child(odd) .col-inner,
-body.home .special_home .product-small.col:nth-child(odd) .col-inner {
-  border-top: 2px solid var(--raja-holiday-evergreen) !important;
-}
-
-body.home .speacial_home .product-small.col:nth-child(even) .col-inner,
-body.home .special_home .product-small.col:nth-child(even) .col-inner {
-  border-top: 2px solid var(--raja-holiday-wine) !important;
-}
-
-body.home .speacial_home .box-image,
-body.home .special_home .box-image {
-  background:
-    radial-gradient(ellipse at 0 0, rgba(33, 70, 56, 0.2), transparent 56%),
-    radial-gradient(ellipse at 100% 100%, rgba(91, 40, 51, 0.2), transparent 58%),
-    repeating-linear-gradient(-45deg, #181613, #181613 6px, #201d19 6px, #201d19 12px) !important;
-}
-
-body.home .speacial_home .box-text,
-body.home .special_home .box-text {
-  background:
-    linear-gradient(135deg, rgba(33, 70, 56, 0.12), transparent 48%, rgba(91, 40, 51, 0.12)),
-    linear-gradient(180deg, #161411 0%, #0d0c0a 100%) !important;
-}
-
-body.home .speacial_home .badge-container .badge,
-body.home .speacial_home .badge-container .badge-inner,
-body.home .speacial_home .onsale,
-body.home .special_home .badge-container .badge,
-body.home .special_home .badge-container .badge-inner,
-body.home .special_home .onsale {
-  background: linear-gradient(135deg, #67323a 0%, #3e1a23 100%) !important;
-  color: var(--raja-holiday-cream) !important;
-  border-color: var(--raja-holiday-gold) !important;
-}
-
-body.home .speacial_home .flickity-prev-next-button,
-body.home .special_home .flickity-prev-next-button {
-  background: var(--raja-holiday-evergreen-deep) !important;
-  border-color: var(--raja-holiday-gold) !important;
-  color: var(--raja-holiday-cream) !important;
-}
-
-body.home .speacial_home .flickity-prev-next-button:focus-visible,
-body.home .special_home .flickity-prev-next-button:focus-visible {
-  outline: 2px solid #fff3c4 !important;
-  outline-offset: 3px !important;
-}
-
-@media (hover: hover) and (pointer: fine) {
-  body.home .special_home_text .raja-xmas-cta:hover {
-    color: #ffffff !important;
-    background: linear-gradient(135deg, var(--raja-holiday-wine), var(--raja-holiday-wine-deep));
-    border-color: var(--raja-holiday-gold);
-  }
-
-  body.home .speacial_home .flickity-prev-next-button:hover,
-  body.home .special_home .flickity-prev-next-button:hover {
-    background: var(--raja-holiday-wine-deep) !important;
-    color: #ffffff !important;
-  }
-}
-
