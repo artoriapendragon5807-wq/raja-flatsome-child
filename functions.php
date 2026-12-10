@@ -99,7 +99,7 @@ function my_custom_admin_css() {
   </style>';
 }
 
-add_action( 'wp_body_open', 'raja_render_welcome_bar', 5 );
+add_action( 'flatsome_before_header', 'raja_render_welcome_bar', 5 );
 function raja_render_welcome_bar() {
     if ( is_admin() ) {
         return;
