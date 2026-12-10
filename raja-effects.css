@@ -662,10 +662,38 @@ body {
   text-shadow: none !important;
 }
 
+#header .header-main .header-nav-main > li > a {
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.01em !important;
+}
+
 #header .header-main .header-nav-main > li > a:hover,
 #header .header-main .header-nav-main > li.current-menu-item > a,
 #header .header-main .header-nav-main > li.current-menu-ancestor > a {
   color: var(--raja-page-wine) !important;
+}
+
+@media (min-width: 850px) {
+  body.home #header.has-transparent .header-main .header-nav-main > li > a,
+  body.home #header.has-transparent .header-main .header-button a,
+  body.home #header.has-transparent .header-main .header-button .icon {
+    color: #fffaf0 !important;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.72) !important;
+  }
+
+  body.home #header.has-transparent .header-main .header-nav-main > li > a:hover,
+  body.home #header.has-transparent .header-main .header-nav-main > li > a:focus-visible,
+  body.home #header.has-transparent .header-main .header-nav-main > li.current-menu-item > a,
+  body.home #header.has-transparent .header-main .header-nav-main > li.current-menu-ancestor > a,
+  body.home #header.has-transparent .header-main .header-button a:hover,
+  body.home #header.has-transparent .header-main .header-button a:focus-visible {
+    color: #f0cb5d !important;
+  }
+
+  body.home #header.has-transparent .header-main .header-nav-main > li.raja-nav-search-item > a.raja-nav-search-link {
+    color: #f0cb5d !important;
+  }
 }
 
 #header .header-main .header-nav-main > li.raja-nav-search-item > a.raja-nav-search-link {
