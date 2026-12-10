@@ -5,10 +5,10 @@
   pointer-events: none;
   z-index: 999999;
   overflow: hidden;
-  opacity: 0.78;
+  opacity: 0.2;
   background-image:
     radial-gradient(circle, rgba(255, 255, 255, 0.9) 2px, transparent 3.2px),
-    radial-gradient(circle, rgba(255, 255, 255, 0.75) 1.5px, transparent 2.8px),
+    radial-gradient(circle, rgba(184, 143, 45, 0.4) 1.3px, transparent 2.8px),
     radial-gradient(circle, rgba(255, 255, 255, 0.85) 2.5px, transparent 3.8px);
   background-size: 280px 280px, 340px 340px, 380px 380px;
   background-position: 25px 40px, 130px 110px, 210px 65px;
@@ -20,10 +20,10 @@
   position: absolute;
   inset: -100% 0 0 0;
   pointer-events: none;
-  opacity: 0.55;
+  opacity: 0.14;
   background-image:
     radial-gradient(circle, rgba(255, 255, 255, 0.8) 1.8px, transparent 3px),
-    radial-gradient(circle, rgba(255, 255, 255, 0.7) 2.2px, transparent 3.5px);
+    radial-gradient(circle, rgba(184, 143, 45, 0.32) 1.4px, transparent 3.5px);
   background-size: 360px 360px, 420px 420px;
   background-position: 85px 50px, 240px 150px;
   animation: rajaWhiteSnowDrift 22s linear infinite;
@@ -48,7 +48,7 @@
 }
 
 body.home .raja-snow-layer {
-  opacity: 0.42;
+  opacity: 0.24;
   background-image:
     radial-gradient(circle, rgba(255, 255, 255, 0.72) 1.7px, transparent 3.2px),
     radial-gradient(circle, rgba(240, 203, 93, 0.5) 1.3px, transparent 2.8px),
@@ -56,7 +56,7 @@ body.home .raja-snow-layer {
 }
 
 body.home .raja-snow-layer::after {
-  opacity: 0.35;
+  opacity: 0.16;
   background-image:
     radial-gradient(circle, rgba(255, 255, 255, 0.68) 1.5px, transparent 3px),
     radial-gradient(circle, rgba(240, 203, 93, 0.38) 1.8px, transparent 3.5px);
@@ -606,5 +606,551 @@ body.home #content .row:has(.raja_video) .col-inner > .raja_video > .raja_video 
   body.home #content .row:has(.raja_video) .col-inner > .raja_video > .raja_video {
     padding: 8px !important;
     border-radius: 13px !important;
+  }
+}
+
+:root {
+  --raja-page-ivory: #f5efdf;
+  --raja-page-paper: #fffaf0;
+  --raja-page-ink: #2d302a;
+  --raja-page-muted: #5b5a52;
+  --raja-page-evergreen: #214638;
+  --raja-page-wine: #5b2833;
+  --raja-page-gold: #9a7629;
+  --raja-page-line: rgba(139, 108, 49, 0.3);
+}
+
+html,
+body {
+  background-color: var(--raja-page-ivory);
+}
+
+body {
+  color: var(--raja-page-ink);
+}
+
+#wrapper,
+#main {
+  color: var(--raja-page-ink);
+  background-color: var(--raja-page-ivory) !important;
+}
+
+#main {
+  background-image: linear-gradient(180deg, #f8f2e4 0%, var(--raja-page-ivory) 34rem, #f3eddd 100%) !important;
+}
+
+#main a:not(.button) {
+  color: var(--raja-page-evergreen);
+}
+
+#main a:not(.button):hover {
+  color: var(--raja-page-wine);
+}
+
+#header .header-main,
+#header .header-wrapper.sticky-jump .header-main,
+#header .header-wrapper.stuck .header-main {
+  background: linear-gradient(180deg, #fffaf0 0%, #f3ead7 100%) !important;
+  border-bottom: 1px solid rgba(154, 118, 41, 0.4) !important;
+  box-shadow: 0 4px 18px rgba(32, 54, 42, 0.12) !important;
+}
+
+#header .header-main .header-nav-main > li > a,
+#header .header-main .header-button a,
+#header .header-main .header-button .icon {
+  color: var(--raja-page-evergreen) !important;
+  text-shadow: none !important;
+}
+
+#header .header-main .header-nav-main > li > a:hover,
+#header .header-main .header-nav-main > li.current-menu-item > a,
+#header .header-main .header-nav-main > li.current-menu-ancestor > a {
+  color: var(--raja-page-wine) !important;
+}
+
+#header .header-main .header-nav-main > li.raja-nav-search-item > a.raja-nav-search-link {
+  color: var(--raja-page-gold) !important;
+  filter: none !important;
+}
+
+#header .header-main .raja-hover-search-panel {
+  color: var(--raja-page-ink) !important;
+  background: rgba(255, 250, 240, 0.98) !important;
+  border-color: rgba(154, 118, 41, 0.52) !important;
+  box-shadow: 0 12px 28px rgba(32, 54, 42, 0.2) !important;
+}
+
+#header .header-main input.raja-hover-search-input,
+#header .header-main input.raja-hover-search-input::placeholder,
+#header .header-main .raja-hover-search-ico {
+  color: var(--raja-page-evergreen) !important;
+}
+
+#main .page-title {
+  color: var(--raja-page-ink);
+  background: linear-gradient(110deg, #f8f2e4, #efe5d2 58%, #fbf7ec) !important;
+  border-bottom: 1px solid rgba(154, 118, 41, 0.34);
+}
+
+#main .page-title h1,
+#main .page-title .page-title-inner,
+#main .page-title .breadcrumbs,
+#main .page-title .woocommerce-breadcrumb {
+  color: var(--raja-page-ink);
+}
+
+#main .page-title .breadcrumbs a,
+#main .page-title .woocommerce-breadcrumb a {
+  color: var(--raja-page-evergreen);
+}
+
+#footer > .section {
+  color: var(--raja-page-ink) !important;
+  background: linear-gradient(125deg, #f8f2e4, #eee4d0 54%, #f7f0e2) !important;
+  border-top: 1px solid rgba(154, 118, 41, 0.38);
+}
+
+#footer > .section .text,
+#footer > .section p,
+#footer > .section li,
+#footer > .section .section-title,
+#footer > .section .widget-title {
+  color: var(--raja-page-ink) !important;
+}
+
+#footer > .section .section-title b {
+  background-color: var(--raja-page-gold);
+}
+
+#footer > .section a:not(.button) {
+  color: var(--raja-page-evergreen) !important;
+}
+
+#footer > .section a:not(.button):hover {
+  color: var(--raja-page-wine) !important;
+}
+
+#footer .social-icons a {
+  color: var(--raja-page-evergreen) !important;
+  border-color: rgba(154, 118, 41, 0.58) !important;
+}
+
+#footer .social-icons a:hover,
+#footer .social-icons a:focus-visible {
+  color: var(--raja-page-wine) !important;
+  border-color: var(--raja-page-wine) !important;
+}
+
+#footer .absolute-footer {
+  color: var(--raja-page-ink) !important;
+  background: #e9dfca !important;
+  border-top: 1px solid rgba(154, 118, 41, 0.34);
+}
+
+#footer .absolute-footer a,
+#footer .absolute-footer .copyright-footer {
+  color: var(--raja-page-ink) !important;
+}
+
+#footer .absolute-footer a:hover {
+  color: var(--raja-page-wine) !important;
+}
+
+.woocommerce-breadcrumb,
+.woocommerce-breadcrumb a,
+.breadcrumbs,
+.breadcrumbs a {
+  color: var(--raja-page-evergreen);
+}
+
+.product-small .col-inner,
+.woocommerce .product-small .col-inner {
+  background: var(--raja-page-paper);
+  border: 1px solid var(--raja-page-line);
+  border-radius: 8px;
+  box-shadow: 0 8px 22px rgba(40, 44, 35, 0.08);
+}
+
+.product-small .box-image {
+  background: linear-gradient(145deg, #f7f0e2, #eee5d3);
+  border-bottom: 1px solid rgba(154, 118, 41, 0.18);
+}
+
+.product-small .box-text {
+  color: var(--raja-page-ink);
+  background: linear-gradient(180deg, #fffaf0, #f7f0e2);
+}
+
+.product-small .box-text .category {
+  color: var(--raja-page-wine);
+}
+
+.product-small .box-text .name a {
+  color: var(--raja-page-evergreen);
+}
+
+.product-small .box-text .name a:hover,
+.product-small .box-text .name a:focus-visible {
+  color: var(--raja-page-wine);
+}
+
+.product-small .price,
+.product-small .price-wrapper,
+.product-small .price .woocommerce-Price-amount {
+  color: var(--raja-page-evergreen);
+}
+
+.product-small del,
+.product-small del .woocommerce-Price-amount {
+  color: var(--raja-page-muted);
+}
+
+.product-small .badge-container .badge,
+.product-small .badge-container .badge-inner,
+.product-small .onsale {
+  color: #fffaf0;
+  background: var(--raja-page-wine);
+  border: 1px solid var(--raja-page-gold);
+}
+
+body.home .special_home_text .raja-xmas-head {
+  color: var(--raja-page-ink);
+  background: linear-gradient(110deg, #e8dfcc 0%, #fffaf0 52%, #f2e8d9 100%) !important;
+  border: 1px solid rgba(154, 118, 41, 0.46);
+  border-top: 3px solid var(--raja-page-gold);
+  border-bottom: 0 !important;
+  box-shadow: 0 8px 20px rgba(40, 44, 35, 0.08);
+}
+
+body.home .special_home_text .raja-xmas-kicker {
+  color: var(--raja-page-wine) !important;
+}
+
+body.home .special_home_text .raja-xmas-heading {
+  color: var(--raja-page-evergreen) !important;
+}
+
+body.home .special_home_text .raja-xmas-cta {
+  color: #fffaf0 !important;
+  background: var(--raja-page-evergreen) !important;
+  border-color: var(--raja-page-gold) !important;
+}
+
+body.home .speacial_home,
+body.home .special_home {
+  color: var(--raja-page-ink) !important;
+  background: linear-gradient(135deg, #f8f2e4, #efe5d2 58%, #f9f4e8) !important;
+  border: 1px solid rgba(154, 118, 41, 0.42) !important;
+  border-top: 0 !important;
+  box-shadow: 0 12px 26px rgba(40, 44, 35, 0.1) !important;
+}
+
+body.home .speacial_home .product-small.col .col-inner,
+body.home .special_home .product-small.col .col-inner {
+  background: var(--raja-page-paper) !important;
+  border: 1px solid rgba(154, 118, 41, 0.34) !important;
+  border-radius: 8px !important;
+  box-shadow: 0 8px 22px rgba(40, 44, 35, 0.11) !important;
+}
+
+body.home .speacial_home .box-image,
+body.home .special_home .box-image {
+  background: linear-gradient(145deg, #f7f0e2, #eee5d3) !important;
+  border-bottom: 1px solid rgba(154, 118, 41, 0.24) !important;
+}
+
+body.home .speacial_home .box-text,
+body.home .special_home .box-text {
+  color: var(--raja-page-ink) !important;
+  background: linear-gradient(180deg, #fffaf0, #f7f0e2) !important;
+}
+
+body.home .speacial_home .box-text .category,
+body.home .special_home .box-text .category {
+  color: var(--raja-page-wine) !important;
+}
+
+body.home .speacial_home .box-text .name a,
+body.home .special_home .box-text .name a {
+  color: var(--raja-page-evergreen) !important;
+}
+
+body.home .speacial_home .price-wrapper,
+body.home .speacial_home .price-wrapper .price,
+body.home .speacial_home .price-wrapper .woocommerce-Price-amount,
+body.home .special_home .price-wrapper,
+body.home .special_home .price-wrapper .price,
+body.home .special_home .price-wrapper .woocommerce-Price-amount {
+  color: var(--raja-page-evergreen) !important;
+}
+
+body.home .speacial_home .box-text del,
+body.home .speacial_home .box-text del .woocommerce-Price-amount,
+body.home .special_home .box-text del,
+body.home .special_home .box-text del .woocommerce-Price-amount {
+  color: var(--raja-page-muted) !important;
+}
+
+body.home .speacial_home .flickity-prev-next-button,
+body.home .special_home .flickity-prev-next-button {
+  color: var(--raja-page-evergreen) !important;
+  background: #fffaf0 !important;
+  border-color: var(--raja-page-gold) !important;
+}
+
+.ippo_set {
+  color: var(--raja-page-ink);
+  background:
+    radial-gradient(ellipse at 10% 0, rgba(33, 70, 56, 0.08), transparent 44%),
+    linear-gradient(130deg, #f8f2e4, #efe5d2 58%, #f9f4e8) !important;
+  border-top: 1px solid rgba(154, 118, 41, 0.42) !important;
+  border-bottom: 1px solid rgba(154, 118, 41, 0.42) !important;
+  box-shadow: none !important;
+}
+
+.ippo_set .product-small.col .col-inner {
+  background: var(--raja-page-paper) !important;
+  border-color: rgba(154, 118, 41, 0.34) !important;
+  box-shadow: 0 8px 22px rgba(40, 44, 35, 0.1) !important;
+}
+
+.ippo_set .box-image {
+  background: linear-gradient(145deg, #f7f0e2, #eee5d3) !important;
+  border-bottom-color: rgba(154, 118, 41, 0.24) !important;
+}
+
+.ippo_set .box-text {
+  color: var(--raja-page-ink) !important;
+  background: linear-gradient(180deg, #fffaf0, #f7f0e2) !important;
+}
+
+.ippo_set .box-text .category {
+  color: var(--raja-page-wine) !important;
+}
+
+.ippo_set .box-text .name a {
+  color: var(--raja-page-evergreen) !important;
+}
+
+.ippo_set .price-wrapper,
+.ippo_set .price-wrapper .price,
+.ippo_set .price-wrapper .woocommerce-Price-amount {
+  color: var(--raja-page-evergreen) !important;
+}
+
+.raja_set_items_bar {
+  color: var(--raja-page-ink);
+  background: linear-gradient(115deg, #f8f2e4, #eee4d0) !important;
+  border-color: rgba(154, 118, 41, 0.42);
+}
+
+.raja_set_items_bar strong {
+  color: var(--raja-page-evergreen);
+}
+
+.woocommerce,
+.woocommerce-page {
+  color: var(--raja-page-ink);
+}
+
+.woocommerce .woocommerce-message,
+.woocommerce .woocommerce-info,
+.woocommerce .woocommerce-error {
+  color: var(--raja-page-ink);
+  background: var(--raja-page-paper);
+  border-top-color: var(--raja-page-gold);
+  box-shadow: 0 6px 18px rgba(40, 44, 35, 0.06);
+}
+
+.woocommerce .woocommerce-message {
+  border-left: 3px solid var(--raja-page-evergreen);
+}
+
+.woocommerce .woocommerce-info {
+  border-left: 3px solid var(--raja-page-gold);
+}
+
+.woocommerce .woocommerce-error {
+  color: #672a32;
+  background: #fbefeb;
+  border-left: 3px solid var(--raja-page-wine);
+}
+
+.woocommerce table.shop_table,
+.woocommerce table.shop_table th,
+.woocommerce table.shop_table td {
+  color: var(--raja-page-ink);
+  border-color: var(--raja-page-line);
+}
+
+.woocommerce table.shop_table {
+  background: var(--raja-page-paper);
+  border-radius: 6px;
+}
+
+.woocommerce table.shop_table thead th {
+  color: var(--raja-page-evergreen);
+  background: #eee4d0;
+}
+
+.woocommerce table.shop_table td {
+  background: rgba(255, 250, 240, 0.72);
+}
+
+.woocommerce table.shop_table a:not(.button) {
+  color: var(--raja-page-evergreen);
+}
+
+.woocommerce a.remove {
+  color: var(--raja-page-wine) !important;
+}
+
+.woocommerce .cart-collaterals .cart_totals,
+.woocommerce-checkout #customer_details,
+.woocommerce-checkout #order_review,
+.woocommerce-checkout #payment,
+.woocommerce form.checkout_coupon,
+.woocommerce form.login,
+.woocommerce form.register {
+  color: var(--raja-page-ink);
+  background: var(--raja-page-paper);
+  border: 1px solid var(--raja-page-line);
+  border-radius: 6px;
+  box-shadow: 0 8px 22px rgba(40, 44, 35, 0.06);
+}
+
+.woocommerce-checkout #customer_details {
+  padding: clamp(16px, 2.4vw, 28px);
+}
+
+.woocommerce-checkout #order_review,
+.woocommerce-checkout #payment {
+  padding: clamp(14px, 2vw, 22px);
+}
+
+.woocommerce-checkout #payment div.payment_box {
+  color: var(--raja-page-ink);
+  background: #f1e8d7;
+}
+
+.woocommerce-checkout #payment div.payment_box::before {
+  border-bottom-color: #f1e8d7;
+}
+
+.woocommerce-checkout #payment ul.payment_methods {
+  border-bottom-color: var(--raja-page-line);
+}
+
+.woocommerce-checkout #payment .payment_method label,
+.woocommerce-checkout #order_review .product-name,
+.woocommerce-checkout #order_review .product-total {
+  color: var(--raja-page-ink);
+}
+
+.woocommerce form .form-row label,
+.woocommerce form .form-row .required,
+.woocommerce h2,
+.woocommerce h3,
+.woocommerce h4 {
+  color: var(--raja-page-ink);
+}
+
+.woocommerce input[type="text"],
+.woocommerce input[type="email"],
+.woocommerce input[type="tel"],
+.woocommerce input[type="password"],
+.woocommerce input[type="number"],
+.woocommerce input[type="search"],
+.woocommerce textarea,
+.woocommerce select,
+.select2-container--default .select2-selection--single {
+  color: var(--raja-page-ink);
+  background-color: #fffdf7;
+  border-color: rgba(139, 108, 49, 0.48);
+  border-radius: 3px;
+}
+
+.woocommerce input[type="text"]:focus,
+.woocommerce input[type="email"]:focus,
+.woocommerce input[type="tel"]:focus,
+.woocommerce input[type="password"]:focus,
+.woocommerce input[type="number"]:focus,
+.woocommerce input[type="search"]:focus,
+.woocommerce textarea:focus,
+.woocommerce select:focus,
+.select2-container--default.select2-container--focus .select2-selection--single {
+  border-color: var(--raja-page-evergreen);
+  outline: 2px solid rgba(33, 70, 56, 0.2);
+  outline-offset: 1px;
+}
+
+.woocommerce input::placeholder,
+.woocommerce textarea::placeholder {
+  color: #77746b;
+  opacity: 1;
+}
+
+.woocommerce input[type="checkbox"],
+.woocommerce input[type="radio"] {
+  accent-color: var(--raja-page-evergreen);
+}
+
+.select2-dropdown {
+  color: var(--raja-page-ink);
+  background: var(--raja-page-paper);
+  border-color: var(--raja-page-line);
+}
+
+.select2-container--default .select2-results__option--highlighted[aria-selected],
+.select2-container--default .select2-results__option--highlighted[data-selected] {
+  color: #fffaf0;
+  background: var(--raja-page-evergreen);
+}
+
+.woocommerce a.button,
+.woocommerce button.button,
+.woocommerce input.button,
+.woocommerce #respond input#submit,
+.woocommerce #place_order,
+.woocommerce-page a.button,
+.woocommerce-page button.button,
+.woocommerce-page input.button {
+  color: #fffaf0 !important;
+  background: var(--raja-page-evergreen) !important;
+  border: 1px solid var(--raja-page-gold) !important;
+  border-radius: 3px;
+  text-shadow: none !important;
+  box-shadow: 0 5px 14px rgba(33, 70, 56, 0.16);
+}
+
+.woocommerce a.button:hover,
+.woocommerce button.button:hover,
+.woocommerce input.button:hover,
+.woocommerce #respond input#submit:hover,
+.woocommerce #place_order:hover,
+.woocommerce-page a.button:hover,
+.woocommerce-page button.button:hover,
+.woocommerce-page input.button:hover {
+  color: #fffaf0 !important;
+  background: var(--raja-page-wine) !important;
+  border-color: var(--raja-page-gold) !important;
+}
+
+.woocommerce a.button:focus-visible,
+.woocommerce button.button:focus-visible,
+.woocommerce input.button:focus-visible,
+.woocommerce #respond input#submit:focus-visible,
+.woocommerce #place_order:focus-visible,
+.woocommerce-page a.button:focus-visible,
+.woocommerce-page button.button:focus-visible,
+.woocommerce-page input.button:focus-visible {
+  outline: 2px solid var(--raja-page-gold) !important;
+  outline-offset: 3px !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .raja-snow-layer,
+  .raja-snow-layer::after {
+    animation: none !important;
   }
 }
